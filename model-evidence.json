@@ -1,0 +1,225 @@
+{
+  "current": {
+    "release_id": "IND-2026-11-18",
+    "issue_utc": "2026-11-18T00:00:00Z",
+    "model_version": "gefs-worldpop-india-impact-pdfm-v3",
+    "district_model": "GEFS baseline; frozen operational queue uses GEFS_SEVERITY, not a PDFM-corrected forecast.",
+    "spatial_model": "31-member GEFS hazard footprints over WorldPop 2025; the map reads uncorrected ensemble-mean exposure fields.",
+    "pdfm_status": "Not applied to the current release: 0 of 4,410 records have PDFM-corrected exposure.",
+    "note": "The version identifier retains “pdfm-v3”, but 4,340 records are VECTOR_NOT_ISSUE_QUALIFIED and 70 have no forecast. The frozen 2025 PDFM results below are retrospective research evidence; they do not describe the model used in this current map.",
+    "record_count": 4410,
+    "district_count": 735,
+    "pdfm_corrected_records": 0,
+    "pdfm_status_counts": {
+      "VECTOR_NOT_ISSUE_QUALIFIED": 4340,
+      "FORECAST_UNAVAILABLE": 70
+    },
+    "generated_at_utc": "2026-11-20T08:43:36.670631+00:00",
+    "sealed_sha256": "2184661dded15bb4629ba7c103cf0aff9bf5bd3ef3927a691ca141afcae95885",
+    "windows": [
+      {
+        "horizon_days": 14,
+        "start": "2026-11-18",
+        "end_exclusive": "2026-12-02",
+        "definition": "CONTINUOUS_FROM_INIT"
+      },
+      {
+        "horizon_days": 28,
+        "start": "2026-11-18",
+        "end_exclusive": "2026-12-16",
+        "definition": "CONTINUOUS_FROM_INIT"
+      }
+    ]
+  },
+  "retrospective": {
+    "period": "Archived 2025 forecasts; held-out test issues 22 September–29 December 2025 (15 issues).",
+    "scope": "Six archived lead-week scenarios; 735-district frame with scenario-specific valid common support. Heat at 14 days uses 700 comparable districts per issue, 10,500 district-weeks, and a national Top-50 per issue.",
+    "mae_rows": [
+      {
+        "scenario": "Excess rainfall · 14 days",
+        "scenario_id": "heavy_rain-14",
+        "conventional": 168.53171095097986,
+        "direct_pdfm": 169.27727038547857,
+        "climate_conditioned_pdfm": 167.09162962829063,
+        "unit": "thousands of people per district-week",
+        "district_weeks": 10980
+      },
+      {
+        "scenario": "Excess rainfall · 28 days",
+        "scenario_id": "heavy_rain-28",
+        "conventional": 188.4562102015007,
+        "direct_pdfm": 194.30898967581743,
+        "climate_conditioned_pdfm": 187.75258715049142,
+        "unit": "thousands of people per district-week",
+        "district_weeks": 10980
+      },
+      {
+        "scenario": "Rainfall deficit · 14 days",
+        "scenario_id": "rain_deficit-14",
+        "conventional": 48.97124067976931,
+        "direct_pdfm": 50.372601987262556,
+        "climate_conditioned_pdfm": 49.08649485139403,
+        "unit": "thousands of people per district-week",
+        "district_weeks": 10205
+      },
+      {
+        "scenario": "Rainfall deficit · 28 days",
+        "scenario_id": "rain_deficit-28",
+        "conventional": 69.69343064049951,
+        "direct_pdfm": 71.8057309515924,
+        "climate_conditioned_pdfm": 69.57027617973911,
+        "unit": "thousands of people per district-week",
+        "district_weeks": 9895
+      },
+      {
+        "scenario": "Persistent heat · 14 days",
+        "scenario_id": "heat-14",
+        "conventional": 49.511713268079696,
+        "direct_pdfm": 46.2739251701371,
+        "climate_conditioned_pdfm": 47.244499856559166,
+        "unit": "thousands of people per district-week",
+        "district_weeks": 10500
+      },
+      {
+        "scenario": "Persistent heat · 28 days",
+        "scenario_id": "heat-28",
+        "conventional": 43.108089935509426,
+        "direct_pdfm": 44.653423931285126,
+        "climate_conditioned_pdfm": 45.58248727400106,
+        "unit": "thousands of people per district-week",
+        "district_weeks": 10500
+      }
+    ],
+    "heat14_priority_rows": [
+      {
+        "model": "Largest population first",
+        "model_id": "population_only",
+        "capture_pct": 23.242581572840106,
+        "event_hits": 20,
+        "total_events": 310,
+        "top_k": 50,
+        "issue_count": 15,
+        "selected_district_issues": 750,
+        "capture_population": "all population; CPC footprint × WorldPop, people-weeks"
+      },
+      {
+        "model": "GEFS hazard severity",
+        "model_id": "hazard_only",
+        "capture_pct": 7.3626869141212605,
+        "event_hits": 39,
+        "total_events": 310,
+        "top_k": 50,
+        "issue_count": 15,
+        "selected_district_issues": 750,
+        "capture_population": "all population; CPC footprint × WorldPop, people-weeks"
+      },
+      {
+        "model": "Conventional correction",
+        "model_id": "B2",
+        "capture_pct": 18.048987817684942,
+        "event_hits": 30,
+        "total_events": 310,
+        "top_k": 50,
+        "issue_count": 15,
+        "selected_district_issues": 750,
+        "capture_population": "all population; CPC footprint × WorldPop, people-weeks"
+      },
+      {
+        "model": "Direct PDFM correction",
+        "model_id": "B3",
+        "capture_pct": 17.59034962021156,
+        "event_hits": 30,
+        "total_events": 310,
+        "top_k": 50,
+        "issue_count": 15,
+        "selected_district_issues": 750,
+        "capture_population": "all population; CPC footprint × WorldPop, people-weeks"
+      },
+      {
+        "model": "Climate-conditioned PDFM",
+        "model_id": "Interaction",
+        "capture_pct": 21.029039852163322,
+        "event_hits": 36,
+        "total_events": 310,
+        "top_k": 50,
+        "issue_count": 15,
+        "selected_district_issues": 750,
+        "capture_population": "all population; CPC footprint × WorldPop, people-weeks"
+      }
+    ],
+    "model_definitions": [
+      {
+        "model": "Conventional correction",
+        "definition": "GEFS fractional-logit exposure correction with weather, season and conventional geography."
+      },
+      {
+        "model": "Direct PDFM correction",
+        "definition": "The same conventional correction plus 12 district PDFM principal components: four each from Search, Maps/Busyness, and Weather/Air Quality."
+      },
+      {
+        "model": "Climate-conditioned PDFM",
+        "definition": "The additive PDFM correction plus 36 interactions between the 12 PDFM components and three climate predictors; separate ridge penalty for interactions."
+      }
+    ],
+    "training_issues": {
+      "start": "2025-01-06",
+      "end": "2025-06-30",
+      "count": 26
+    },
+    "validation_issues": {
+      "start": "2025-07-21",
+      "end": "2025-09-01",
+      "count": 7
+    },
+    "test_issues": {
+      "start": "2025-09-22",
+      "end": "2025-12-29",
+      "count": 15
+    },
+    "direct_heat14_mae_improvement_pct": 6.539438618113835,
+    "climate_conditioned_mae_improved_scenarios": 4
+  },
+  "caveats": [
+    "Direct PDFM lowers 14-day heat MAE by 6.54%, while its Top-50 exposure capture is 17.59% versus 18.05% for conventional correction; both hit 30 of 310 physical events. The 21.03% capture and 36 hits belong to the separate climate-conditioned model.",
+    "Capture percentages here concern all-population CPC × WorldPop estimated exposure people-weeks. Women aged 15–49 have different denominators and capture rates; these must not be interchanged.",
+    "CPC hazard footprints over WorldPop are physical exposure estimates, not observed displacement, service interruption, pregnancy outcomes or actual disaster losses.",
+    "The 2025 evaluation used archived lead-week windows [day 14, day 21) and [day 28, day 35). The current product uses continuous Next 14 Days and Next 28 Days from initialization; retrospective scores are not direct validation of the changed window definition.",
+    "The PDFM snapshot was October 2025 and became locally available in November 2026. Its availability at the dates of the 2025 forecast issues is not established, so these PDFM results remain retrospective rather than prospective skill claims.",
+    "The test era was previously inspected. Frozen temporal/spatial holdouts and registered ranking budgets constrain the comparison, but do not establish cross-year or cross-heat-season generalization."
+  ],
+  "sources": [
+    {
+      "title": "Frozen 2025 Historical & Evaluation display",
+      "url": "historical-evaluation.html"
+    },
+    {
+      "title": "PDFM research paper",
+      "url": "https://arxiv.org/abs/2411.07207"
+    },
+    {
+      "title": "NOAA GEFS official archive",
+      "url": "https://noaa-gefs-pds.s3.amazonaws.com/index.html"
+    },
+    {
+      "title": "NOAA CPC observations",
+      "url": "https://psl.noaa.gov/data/gridded/data.cpc.globaltemp.html"
+    }
+  ],
+  "source_paths": {
+    "mae_and_direct_pdfm_priority": "../output/Climate Pulse Final Submission/results/archived_interaction_metrics.csv",
+    "registered_priority": "../output/Climate Pulse Final Submission/results/registered_test.csv",
+    "frozen_display_builder": "scripts/historical_evaluation_display.py",
+    "model_specification": "../Climate Pulse PDFM Evaluation/PROTOCOL.md",
+    "interaction_implementation": "../Climate Pulse PDFM Interaction/pdfm_interaction.py",
+    "temporal_split": "../Climate Pulse PDFM Exposure/split.json",
+    "current_feed": "apps/climate-pulse-national-monitoring/public/latest-forecasts.json",
+    "current_manifest": "outputs/operational/IND-2026-11-18/manifest.json",
+    "current_records": "outputs/operational/IND-2026-11-18/national_admin2.csv",
+    "current_map_export": "scripts/refresh_operational_feed.py:display"
+  },
+  "evidence_sha256": {
+    "archived_interaction_metrics.csv": "cbacc1b4cca5a94d249d537da56cf49d12ac9954678a3d093f6d88f30238f0d4",
+    "registered_test.csv": "7ec029985d7d25fd47edda3704816060eb9936758300018db309486fe3e661a0",
+    "national_admin2.csv": "2184661dded15bb4629ba7c103cf0aff9bf5bd3ef3927a691ca141afcae95885"
+  }
+}

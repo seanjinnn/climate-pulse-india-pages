@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Climate Pulse India</title>
+    <meta name="description" content="District forecasts, field reports, and historical evaluation for India.">
+    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-Xnfpn9eZ.js"></script>
+    <link rel="stylesheet" crossorigin href="/climate-pulse-india-pages/assets/index-CLn1ZNsV.css">
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="shell masthead-inner">
+        <div class="brand"><span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M3 17h7l4-8 4 15 4-7h7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span><span>Climate Pulse <span class="brand-country">India</span></span></div>
+        <span id="user-id" class="user-label" hidden></span>
+        <button type="button" id="sign-out" class="outline-button" hidden>Sign out</button>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="app-navigation">
+        <nav class="section-nav" aria-label="Climate Pulse sections">
+          <a href="#national-monitoring" data-app-route aria-current="page">Climate Risks</a>
+          <a href="#maternal-heat" data-app-route>Maternal Heat</a>
+          <a href="#field-reports" data-app-route>Field Review</a>
+        </nav>
+        <a class="methods-nav" href="#historical-evaluation" data-app-route>Methods &amp; Evaluation</a>
+      </div>
+      <section id="field-reports" hidden>
+        <div class="page-intro"><h1>Verification Tasks</h1></div>
+        <section class="panel report-content" aria-label="District field reports">
+          <div id="report-login">
+            <p>Sign in to see assigned verification tasks, field observations and review decisions.</p>
+            <div class="report-login-actions">
+              <button class="primary-button" id="report-sign-in" type="button">Sign in with ArcGIS</button>
+              <a class="outline-button" id="report-register" href="https://africageoportal.maps.arcgis.com/home/signin.html" target="_blank" rel="noopener noreferrer">Create a free ArcGIS account</a>
+            </div>
+            <p class="registration-help">On Africa GeoPortal, select the option to create an account. The project owner grants access to private reports.</p>
+          </div>
+          <p id="report-status" role="status"></p>
+          <div id="report-context" hidden></div>
+          <div id="report-records"></div>
+          <div class="field-review-app-links"><p>Submit observations and returned-report corrections from Android using the same verification task ID.</p><a id="download-field-app" class="outline-button" href="./climate-pulse-field-review-6.6.0.apk" download>Android test app · 6.6.0</a><a href="./field-review-guide.html">Workflow and installation</a></div>
+        </section>
+      </section>
+      <section id="historical-evaluation" hidden>
+        <div class="page-intro"><div><p class="eyebrow">MODEL EVIDENCE</p><h1>Methods &amp; Evaluation</h1></div></div>
+        <section class="panel report-content model-evidence" id="model-evidence" aria-label="Deployed model and research evaluation" aria-live="polite">Loading model evidence…</section>
+        <details class="panel archived-evaluation"><summary>Full historical evaluation and methods</summary><article class="report-content history-content" id="history-content">Loading evaluation…</article></details>
+      </section>
+      <div id="national-section">
+      <section class="login" id="access">
+        <div class="login-illustration" aria-hidden="true">
+          <svg viewBox="0 0 160 140" fill="none"><path d="M18 99h124M18 73h124M18 47h124M43 25v99M69 25v99M95 25v99M121 25v99" stroke="currentColor" opacity=".19"/><path d="M18 91l25-18 26 14 26-40 26 14 21-29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="95" cy="47" r="5" fill="currentColor"/></svg>
+        </div>
+        <div class="login-copy">
+          <p class="eyebrow">INDIA · DISTRICT FORECASTS</p>
+          <h1>National Monitoring</h1>
+          <p class="intro">Explore persistent heat, excessive rainfall, and rainfall deficit across 735 districts. Compare hazard and population exposure for the next forecast period.</p>
+          <button id="sign-in" class="primary-button" type="button">Sign in with ArcGIS <span aria-hidden="true">↗</span></button>
+          <p class="login-status" id="access-status" role="status">Access is restricted to authorized ArcGIS users.</p>
+        </div>
+      </section>
+      <div id="workbench" hidden>
+        <div class="page-intro">
+          <div><p class="eyebrow">INDIA · DISTRICT FORECASTS</p><h1>National Monitoring</h1></div>
+          <dl class="forecast-meta" aria-label="Forecast calendar">
+            <div><dt>GEFS initialized</dt><dd id="issued"></dd></div>
+            <div><dt id="target-label">Target window</dt><dd id="target-period"></dd></div>
+          </dl>
+        </div>
+        <section class="controls panel" aria-label="Forecast controls">
+          <label class="control-set" id="scenario-control" hidden><span class="control-label">Scenario</span><select id="maternal-scenario"><option value="current">Current Forecast</option><option value="historical">Historical Case · 2025</option></select></label>
+          <div class="control-set"><span class="control-label" id="hazard-label">Hazard</span><div class="segment" id="hazard" role="group" aria-labelledby="hazard-label"></div></div>
+          <div class="control-set" id="forecast-window-control"><span class="control-label" id="lead-label">Forecast window</span><div class="segment" id="horizon" role="group" aria-labelledby="lead-label"></div></div>
+          <div class="control-set metric-control"><label for="metric" class="control-label">Map indicator</label><select id="metric"></select></div>
+        </section>
+        <section id="maternal-coverage" class="maternal-coverage" aria-label="Data scope" hidden><span id="assessed-districts"></span><span id="scored-population-coverage"></span><button id="maternal-methods-button" class="text-button" type="button">Data &amp; methods</button></section>
+        <dialog id="maternal-methods" class="methods-dialog" aria-labelledby="methods-heading"><header><h2 id="methods-heading">Methods &amp; Validation</h2><button id="methods-close" class="outline-button" type="button">Close</button></header><div id="methods-content"></div><section class="methods-case"><h3>Odisha Verified FRU case study</h3><p>Official registered FRU records, verified locations and original road-access and E2SFCA validation remain a separate historical case.</p><button id="odisha-case-open" class="outline-button" type="button">Open Odisha FRU case study</button></section></dialog>
+        <div class="state-banner" id="state" role="status" aria-live="polite" hidden></div>
+        <div class="state-banner" id="pregnancy-guidance" hidden>
+          <strong>Maternal heat planning.</strong> Estimated annual pregnancies from WorldPop 2015 in the forecast heat footprint. Current pregnancy counts are unavailable. <a id="pregnancy-source" target="_blank" rel="noopener">WorldPop source</a>
+        </div>
+        <section id="heat-access-summary" class="panel heat-access-summary" aria-label="Historical heat and road-access summary" hidden></section>
+        <details id="pregnancy-planning" class="panel pregnancy-planning" hidden>
+          <summary id="pregnancy-planning-entry">
+            <span><strong>Pregnancy &amp; Antenatal Planning</strong><span id="pregnancy-planning-coverage"></span></span>
+            <span class="planning-choose">Choose district</span>
+          </summary>
+          <form id="pregnancy-planning-form">
+            <label for="pregnancy-planning-district">District</label>
+            <select id="pregnancy-planning-district" required><option value="">Select a district</option></select>
+            <button class="outline-button" type="submit">Open district context</button>
+          </form>
+        </details>
+        <div id="maternal-workspace-tabs" class="workspace-tabs" role="tablist" aria-label="Maternal Heat workspace" hidden><button type="button" id="workspace-tab-map" role="tab" aria-controls="map-panel" aria-selected="true" data-pane="map">Map</button><button type="button" id="workspace-tab-list" role="tab" aria-controls="priority-panel" aria-selected="false" tabindex="-1" data-pane="list">Priority List</button><button type="button" id="workspace-tab-details" role="tab" aria-controls="details-drawer" aria-selected="false" tabindex="-1" data-pane="details">Details</button></div>
+        <div class="workspace">
+          <section id="map-panel" class="map-card panel" aria-label="National forecast map">
+            <header class="card-header"><div><h2 id="map-heading">District forecast</h2><p id="map-subtitle"></p></div><span class="coverage-tag" id="coverage-tag">735 districts</span></header>
+            <div class="map-stage">
+              <div class="map-canvas" id="map" aria-label="Interactive district forecast map"></div>
+              <div class="map-tools" aria-label="Map controls"><button id="zoom-in" type="button" aria-label="Zoom in">+</button><button id="zoom-out" type="button" aria-label="Zoom out">−</button><button id="reset-map" type="button" aria-label="Reset to India" title="Reset to India">⌂</button></div>
+              <section class="legend" id="legend" aria-label="Map legend"></section>
+            </div>
+            <footer class="map-footer">Basemap: United Nations Clear Map | Source: UN Geospatial</footer>
+          </section>
+          <section id="priority-panel" class="ranking-card panel" aria-labelledby="ranking-heading">
+            <header class="card-header"><div><h2 id="ranking-heading">District priorities</h2><p id="rank-meta"></p></div></header>
+            <div id="priority-list-controls" class="priority-list-controls"><label id="national-list-size-control" class="control-set"><span class="control-label">List size</span><select id="national-list-size"><option value="25">25 districts</option><option value="50">50 districts</option></select></label><button id="list-view-all" class="outline-button" type="button" hidden>View all</button></div>
+            <div id="priority-actions" class="priority-actions" hidden><button type="button" id="priority-csv-export" class="outline-button">Export priority CSV</button><p id="priority-export-context"></p></div>
+            <button type="button" id="selected-district-pin" class="selected-district-pin" hidden></button>
+            <div class="ranking-scroll"><table class="rank-table"><thead><tr><th scope="col" id="rank-column-header">Rank</th><th scope="col" id="district-column-header">District / State</th><th scope="col" id="metric-header">Exposure</th></tr></thead><tbody id="priority-list"></tbody></table></div>
+            <div class="rank-footer" id="rank-footer">Select a district to locate it on the map.</div>
+          </section>
+          <section id="details-drawer" class="details-card panel" aria-labelledby="details-heading" tabindex="-1">
+            <header class="card-header"><div><p class="eyebrow">DISTRICT DETAILS</p><h2 id="details-heading">Select a district</h2></div><div class="details-buttons"><button id="clear-district" type="button" class="outline-button" hidden>Clear selection</button><button id="close-details" type="button" class="outline-button" aria-label="Close district details" hidden>Close</button></div></header>
+            <div id="district-details"><p class="details-placeholder">Choose a district on the map or in the ranking to view its forecast, population indicators, and evidence.</p></div>
+        <details class="panel readiness" id="maternal-readiness" hidden>
+          <summary>Preparedness checks</summary>
+          <p><a href="https://www.who.int/publications/i/item/9789240125063">WHO maternal, newborn and child health heat indicators ↗</a></p>
+          <div id="readiness-indicators">Select a district to review preparedness checks.</div>
+        </details>
+          </section>
+        </div>
+        <footer class="page-footer"><span>Climate Pulse India · Forecast release <span id="release"></span></span><a id="legacy" target="_blank" rel="noopener">Original Experience ↗</a></footer>
+      </div>
+      </div>
+    </main>
+  </body>
+</html>

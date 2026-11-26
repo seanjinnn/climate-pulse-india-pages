@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "default_horizon_days": 14,
+  "windows": {
+    "14": {
+      "file": "heat-hospital-IND-2026-11-18-14d.json",
+      "sha256": "143dc1caab6d9c021be17dfcee858a71aa7e62f03fa452b895fa42a989927089",
+      "release_id": "IND-2026-11-18",
+      "issue_utc": "2026-11-18T00:00:00Z",
+      "target_start": "2026-11-18",
+      "target_end_exclusive": "2026-12-02"
+    },
+    "28": {
+      "file": "heat-hospital-IND-2026-11-18-28d.json",
+      "sha256": "f7b212ec0cabcf591d376c41feb5a8e789f89d2389d25eb70cb794000b476142",
+      "release_id": "IND-2026-11-18",
+      "issue_utc": "2026-11-18T00:00:00Z",
+      "target_start": "2026-11-18",
+      "target_end_exclusive": "2026-12-16"
+    }
+  }
+}

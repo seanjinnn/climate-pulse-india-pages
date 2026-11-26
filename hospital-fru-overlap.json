@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "audited_at_utc": "2026-11-22T14:42:50.206813+00:00",
+  "national_hospitals": 6681,
+  "odisha_hospitals": 68,
+  "registered_fru": 96,
+  "located_fru": 84,
+  "supported_nearby_institution_matches": 20,
+  "reviewed_record_matches_site_unresolved": 5,
+  "other_ambiguous_candidates": 5,
+  "not_matched": 66,
+  "existing_crosswalk_accepted_network_intersections": 17,
+  "authoritative_common_facility_ids_available": false,
+  "status_definitions": {
+    "supported_nearby_institution_match": "Same-district compatible institution name or reviewed directory-row link, with FRU verified point and hospital point no more than1km apart. Institutional identity support; not exact campus or current clinical-function verification.",
+    "reviewed_record_match_site_unresolved": "A previously reviewed historical directory-row link is present in the hospital network, but campus location is not supported.",
+    "possible_identity_match_unresolved": "Possible institutional name/type identity with missing or discrepant location; not accepted.",
+    "not_matched_to_accepted_hospital_network": "No supported match to the accepted hospital proxy; not proof of facility absence."
+  },
+  "matching_method": "No fuzzy acceptance. Existing crosswalk/source-row IDs plus exact locality normalization/explicit reviewed spellings, facility type and district checks; <=1km diagnostic proximity screen. Proximity alone is never accepted.",
+  "historical_register_vs_hospital_directory": "Odisha FRU register and historical National Hospital Proxy are overlapping institutional sets, not interchangeable service networks. Their accepted coordinates, supply definitions and calculations remain unchanged.",
+  "interpretation": "No new FRU or EmONC function inferred for any hospital. Hospital proxy points may represent old sites or imprecise directory locations. OSM and directory points can share original imports, so their agreement is not independent clinical validation. Functional capacity remains unknown.",
+  "audit_source": "Existing project facility masters and reviewed crosswalk/campus evidence only; no new web search or facility collection.",
+  "source_metadata": {
+    "official_fru_register": [
+      "https://health.odisha.gov.in/en/healthinstitutes/first-referal-units"
+    ],
+    "hospital_directory_urls": [
+      "https://api.github.com/repos/priyansh17/healthify-life-medical-chatbot/git/blobs/f4ed8bfbd9af622c4b524871a2e54bdc37298450",
+      "https://raw.githubusercontent.com/priyansh17/healthify-life-medical-chatbot/3e05913bf9946d284680e715b653607bd1b81b6c/nin-health-facilities.csv"
+    ],
+    "hospital_reference_dates": [
+      "unknown_historical_directory"
+    ],
+    "fru_coordinate_audit_dates": [
+      "2026-11-20",
+      "2026-11-21"
+    ],
+    "date_interpretation": "Coordinate audit dates and OSM source dates do not establish historical or current clinical function."
+  },
+  "reviewed_locality_aliases": {
+    "athamallik": "athmallik",
+    "nilagiri": "nilgiri",
+    "baragarh": "bargarh",
+    "padmapur": "padampur",
+    "patnagad": "patnagarh",
+    "chhatrapur": "chatrapur",
+    "bhanganagar": "bhanjanagar",
+    "dharmagad": "dharmagarh",
+    "dharamgarh": "dharmagarh",
+    "jeypur": "jeypore",
+    "nabarangpur": "nabarangpur",
+    "redhakhol": "rairakhol",
+    "boneigad": "bonai",
+    "bonaigad": "bonai",
+    "titilagad": "titilagarh"
+  },
+  "historical_type_difference_review": {
+    "OD-FRU-002": "Same Athmallik name/locality; existing master cites the official SDH institution and hospital contact page; old FRU roster says CHC.",
+    "OD-FRU-023": "Existing NIN crosswalk links Hindol CHC to the same named institution; directory level is Sub-District Hospital.",
+    "OD-FRU-084": "Master explicitly records old FRU CHC designation and official district SDH description for Gunupur.",
+    "OD-FRU-086": "Existing reviewed NIN crosswalk links Redhakhol CHC to Rairakhol SDH; retain both historical types.",
+    "OD-FRU-092": "Master explicitly associates the registered Rourkela Area Hospital with RGH; the national directory point is far from the verified campus, so this remains an unresolved candidate."
+  },
+  "output_csv_sha256": "676c5bb854ff54273dc71268afeeda9bc0b62d21b9c18675efb2d4bbab3217f6",
+  "scientific_inputs_unchanged": true,
+  "checks": {
+    "all_96_fru_preserved": true,
+    "original_84_verified_coordinates_preserved": true,
+    "unique_supported_hospital_ids": true,
+    "district_ids_match": true,
+    "compatible_type_required": true,
+    "proximity_alone_not_accepted": true,
+    "no_downloads_or_accessibility_recalculation": true
+  },
+  "districts": [
+    {
+      "district_id": "76128533B32509926596077",
+      "district": "Dhenkanal",
+      "registered_fru": 2,
+      "located_fru": 2,
+      "historical_hospitals": 3,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B32949331695897",
+      "district": "Jagatsinghpur",
+      "registered_fru": 3,
+      "located_fru": 3,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B33451850475260",
+      "district": "Nuapada",
+      "registered_fru": 1,
+      "located_fru": 1,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B34216851275023",
+      "district": "Mayurbhanj",
+      "registered_fru": 5,
+      "located_fru": 5,
+      "historical_hospitals": 4,
+      "supported_nearby_institution_matches": 3
+    },
+    {
+      "district_id": "76128533B44395557448920",
+      "district": "Bolangir",
+      "registered_fru": 4,
+      "located_fru": 2,
+      "historical_hospitals": 4,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B47448948912370",
+      "district": "Koraput",
+      "registered_fru": 4,
+      "located_fru": 2,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B50498617372937",
+      "district": "Rayagada",
+      "registered_fru": 3,
+      "located_fru": 2,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 2
+    },
+    {
+      "district_id": "76128533B52802748445403",
+      "district": "Khurda",
+      "registered_fru": 3,
+      "located_fru": 3,
+      "historical_hospitals": 3,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B58797478961083",
+      "district": "Bhadrak",
+      "registered_fru": 3,
+      "located_fru": 2,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B59504628511334",
+      "district": "Keonjhar",
+      "registered_fru": 7,
+      "located_fru": 7,
+      "historical_hospitals": 3,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B60186573304899",
+      "district": "Angul",
+      "registered_fru": 2,
+      "located_fru": 2,
+      "historical_hospitals": 4,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B6128685860104",
+      "district": "Sundargarh",
+      "registered_fru": 6,
+      "located_fru": 6,
+      "historical_hospitals": 4,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B633842538351",
+      "district": "Ganjam",
+      "registered_fru": 8,
+      "located_fru": 8,
+      "historical_hospitals": 4,
+      "supported_nearby_institution_matches": 2
+    },
+    {
+      "district_id": "76128533B64749652826710",
+      "district": "Deogarh",
+      "registered_fru": 1,
+      "located_fru": 1,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B6884509901047",
+      "district": "Sonepur",
+      "registered_fru": 2,
+      "located_fru": 1,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B70759200975708",
+      "district": "Kalahandi",
+      "registered_fru": 3,
+      "located_fru": 1,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B70842759816811",
+      "district": "Cuttack",
+      "registered_fru": 4,
+      "located_fru": 4,
+      "historical_hospitals": 5,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B73854359719990",
+      "district": "Gajapati",
+      "registered_fru": 3,
+      "located_fru": 1,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B74482494441458",
+      "district": "Baragarh",
+      "registered_fru": 3,
+      "located_fru": 3,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B77719785699048",
+      "district": "Nayagarh",
+      "registered_fru": 2,
+      "located_fru": 2,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B80656256583567",
+      "district": "Puri",
+      "registered_fru": 3,
+      "located_fru": 3,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B81147724102706",
+      "district": "Balasore",
+      "registered_fru": 4,
+      "located_fru": 4,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B84129562351919",
+      "district": "Sambalpur",
+      "registered_fru": 3,
+      "located_fru": 3,
+      "historical_hospitals": 5,
+      "supported_nearby_institution_matches": 2
+    },
+    {
+      "district_id": "76128533B84772375641700",
+      "district": "Boudh",
+      "registered_fru": 1,
+      "located_fru": 1,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B85917349021677",
+      "district": "Malkangiri",
+      "registered_fru": 2,
+      "located_fru": 2,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B8798165946807",
+      "district": "Kandhamal",
+      "registered_fru": 3,
+      "located_fru": 3,
+      "historical_hospitals": 2,
+      "supported_nearby_institution_matches": 1
+    },
+    {
+      "district_id": "76128533B91818883767147",
+      "district": "Jajpur",
+      "registered_fru": 3,
+      "located_fru": 3,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B93240759409313",
+      "district": "Jharsuguda",
+      "registered_fru": 2,
+      "located_fru": 2,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B98951704707517",
+      "district": "Kendrapara",
+      "registered_fru": 3,
+      "located_fru": 3,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    },
+    {
+      "district_id": "76128533B99037046327658",
+      "district": "Nawarangpur",
+      "registered_fru": 3,
+      "located_fru": 2,
+      "historical_hospitals": 1,
+      "supported_nearby_institution_matches": 0
+    }
+  ]
+}

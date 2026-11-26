@@ -1,0 +1,11 @@
+{
+  "version": "6.6.0",
+  "package": "org.climatepulse.india.connected",
+  "file": "climate-pulse-field-review-6.6.0.apk",
+  "bytes": 295801,
+  "sha256": "53ee395889d353662f8da68e951204240190fe080492a54bfcdf11f11ca984b8",
+  "signature": "Demonstration signing certificate; original signer required for in-place upgrades",
+  "public_oauth_configured": true,
+  "acceptance_scope": "INTERNAL_OFFLINE_ONLY_NO_CLOUD_WRITES",
+  "app_cloud_submission": "NOT_RUN_USER_SCOPE"
+}
