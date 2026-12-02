@@ -1,0 +1,399 @@
+{
+  "checked_at": "2026-12-02T19:31:06.225896+00:00",
+  "counts": {
+    "not_modified": 6,
+    "verified": 42
+  },
+  "mode": "online",
+  "reference_years": {
+    "adolescent_girls": 2025,
+    "maternal_mortality": 2023
+  },
+  "scope": "Annual national WDI observations; pinned survey and protection releases. India also checks the live NFHS-6 state catalogue. Other release editions require a new audited parser. Local service operations require separate verification.",
+  "sources": [
+    {
+      "country": "MEX",
+      "expected_sha256": "c650d350af769c67e077bf5805b5088cf93ebc59fb0a74551d49e6589e3061ce",
+      "family": "pinned_publication",
+      "id": "Bases_SSR.zip",
+      "status": "not_modified",
+      "url": "https://conapo.segob.gob.mx/work/models/CONAPO/Datos_Abiertos/SaludSexualyReproductiva/Bases_SSR.zip"
+    },
+    {
+      "country": "MEX",
+      "expected_sha256": "9822ffb8f834e413d1e02e89cc5204f4bcb42e6ff5c8ac957f8137105b2e6072",
+      "family": "pinned_publication",
+      "id": "DDSSRR_ENADID_2023.pdf",
+      "status": "verified",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/942305/DDSSRR_ENADID_2023.pdf"
+    },
+    {
+      "country": "NGA",
+      "expected_sha256": "161d494db22e424cb872b04132f7f5d8f0b9816d8436513b7b21436f001e0e62",
+      "family": "pinned_publication",
+      "id": "DHS_2024",
+      "status": "not_modified",
+      "url": "https://www.health.gov.ng/wp-content/uploads/2025/10/NDHS-2024-Final-Report_Disseminated17102025.pdf"
+    },
+    {
+      "country": "MEX",
+      "expected_sha256": "001415bfd4df3f1987e1a9b7fe93f76d416fb2fd971f8d33419b2571386eed3f",
+      "family": "pinned_publication",
+      "id": "ENDIREH_2021.pdf",
+      "status": "not_modified",
+      "url": "https://www.inegi.org.mx/contenidos/programas/endireh/2021/doc/endireh2021_presentacion_ejecutiva.pdf"
+    },
+    {
+      "country": "IND",
+      "family": "release_catalogue",
+      "id": "NFHS6_catalogue",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/js/ajax/ajax_checkStateList.php"
+    },
+    {
+      "country": "NGA",
+      "expected_sha256": "1b9329c8f3ee6e7f29ab6c0aaa92c2a6b2f6b0a8b24537c7c35d3899370b6322",
+      "family": "pinned_publication",
+      "id": "SARC_directory",
+      "status": "verified",
+      "url": "https://herstoryourstory.ng/download/2580/?tmstv=1795599864"
+    },
+    {
+      "active_sha256": "49baf32b4cc1f573e0625b0319fd1fc8845bd36394de86db8c0a5a7029162352",
+      "family": "national_demography",
+      "id": "SH.STA.MMRT",
+      "source_date": "2026-11-11",
+      "status": "verified",
+      "url": "https://api.worldbank.org/v2/country/IND;MEX;NGA/indicator/SH.STA.MMRT?format=json&date=2015:2026&per_page=100&source=2"
+    },
+    {
+      "country": "MEX",
+      "expected_sha256": "dcc0b637b2f4a62fde631347f23a3cbe4b5e9ef538411d41c8dce6f7cff7cc62",
+      "family": "pinned_publication",
+      "id": "SIMS_ENAPEA_2018_2024.pdf",
+      "status": "not_modified",
+      "url": "https://conapo.segob.gob.mx/work/models/CONAPO/Datos_Abiertos/SaludSexualyReproductiva/INF_ResultSIMS_2018_2024_17122024.pdf"
+    },
+    {
+      "active_sha256": "376cc43ad32070f5ce9fe30e2527a0f94c3dafbb7267a45e42c25c6de7de9cdc",
+      "family": "national_demography",
+      "id": "SP.POP.1519.FE.5Y",
+      "source_date": "2026-11-11",
+      "status": "verified",
+      "url": "https://api.worldbank.org/v2/country/IND;MEX;NGA/indicator/SP.POP.1519.FE.5Y?format=json&date=2015:2026&per_page=100&source=2"
+    },
+    {
+      "active_sha256": "974328687b10d702d26eb86b6d203fe96cfa0c23271839772ff2a119301dffee",
+      "family": "national_demography",
+      "id": "SP.POP.TOTL.FE.IN",
+      "source_date": "2026-11-11",
+      "status": "verified",
+      "url": "https://api.worldbank.org/v2/country/IND;MEX;NGA/indicator/SP.POP.TOTL.FE.IN?format=json&date=2015:2026&per_page=100&source=2"
+    },
+    {
+      "country": "NGA",
+      "expected_sha256": "6cc62f9a60eb5cca74296abcbd571b88d3f9f343e4b7f1429433de1dba0c754d",
+      "family": "pinned_publication",
+      "id": "UNICEF_child_marriage",
+      "status": "not_modified",
+      "url": "https://childmarriagedata.org/country-profiles/nigeria/"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "08dffd82c8a9ec871f26720529e6f0e6f22c15899ed9d35bcdff66ce925529f6",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_01",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Andhra+Pradesh__Andhra+Pradesh+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FAndhra+Pradesh%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "4f41b2f76c8adc378f65943f6c929099c801aa45bf0088f8fdde9e9c6842afcb",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_02",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Arunachal+Pradesh__Arunachal+Pradesh+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FArunachal+Pradesh%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "c3d3d60f35d93e2be18a5271b6dd26f92ab4db5950af28e6fc9290027f9d8c00",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_03",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Assam__Assam_Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FAssam%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "2be8c3501345eb4bf1db92f21abafc2e082b906a03a30fe213396ab8cbfb8269",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_04",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Bihar__Bihar+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FBihar%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "4072ec4d27af3f53d27eaaeba2fcf440029d558db4f0f2ab77f0cbc77ca46752",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_05",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Chhattisgarh__Chhattisgarh+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FChhattisgarh%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "eb256483c638728bc6a31d714dfef8e10fc335a90794d61b8b9b07376caa6e59",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_06",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Goa__Goa+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FGoa%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "e10d95bcddeb1654b9682c7c33af950f4b0b5b857c3036b6d98287ee832bb785",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_07",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Gujarat__Gujarat+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FGujarat%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "cbbaa69c313f6fd95d640b0d8eb0dc401dc1d8dd198f3c4a6b182bf0e495f146",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_08",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Haryana__Haryana+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FHaryana%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "a3700a961c30da956ba3127bc29545ade65d2ac1456987f374d0f863fd42c415",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_09",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Himachal+Pradesh__Himachal+Pradesh+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FHimachal+Pradesh%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "1f7a682b2acf92af9a2b71f2abade78cb44aaeda6f8fe397ffdbafc6bf8ff9e5",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_10",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Jharkhand__Jharkhand+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FJharkhand%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "0e9f9a131b12b16927a0a5799fd9fbf5e66af3465ebc399e41178156b237c405",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_11",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Karnataka__Karnataka+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FKarnataka%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "2bfafe71d41cfa48d54a1881ffe11bc3a286b4a610acd16851840e3a59dfc848",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_12",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Kerala__Kerala+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FKerala%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "3691b7db0cfc6868f176137f7da350c457aa1892649852c579baca1cf3a8bfb2",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_13",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Madhya+Pradesh__Madhya+Pradesh_compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FMadhya+Pradesh%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "18bb8c7118908c406679190a94cf6c3d22f2cf4f7d07ba94f205152ddd0eaab2",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_14",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Maharashtra__Maharashtra+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FMaharashtra%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "33c92f949b58473033690c8817183aa75c652608cd064d583329be534bd4d286",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_16",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Meghalaya__Meghalaya+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FMeghalaya%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "b0a16f499f525274b60295f3549d25e5c8ff0a0f8d223328e413a7ef6577d1a0",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_17",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Mizoram__Mizoram+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FMizoram%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "a92a62486d825e782a70e05ce0222d5f6903909b79bf47a7ff5afd57673706de",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_18",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Nagaland__Nagaland+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FNagaland%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "10add7229840f10905a2bc0e606671faaa4e511f87c86e04068f7ee471cdaf0f",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_19",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Odisha__Odisha+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FOdisha%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "54145d17cf7fba37ce5656fe48362d258dc0a46ba36f9fddf756d95ad8d80938",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_20",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Punjab__Punjab+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FPunjab%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "f90254c580d05e4ed85c9e627b2f2cdd6801637e9bbdbe1e54a9da4e8a561552",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_21",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Rajasthan__Rajasthan+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FRajasthan%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "9bc29c6cb086d39e086441148cdc660cde526189ac1ed28e7372c2638be76608",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_22",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Sikkim__Sikkim+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FSikkim%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "8352efea575fbfddf0a78a1d135325fe3bb5132ad77afa02f08492b233dd4501",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_23",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Tamil+Nadu__Tamil+Nadu+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FTamil+Nadu%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "6d07bf26e657ce9135d3e9b2df12952ba118a5d45b98f13877bf23e0592cc974",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_24",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Telangana__Telangana+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FTelangana%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "d13f3306f6de8bd4217f2223d1f970056b78dd043ad8623338c7098f813de036",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_25",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Tripura__Tripura+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FTripura%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "47c8c6ac10297ee1b1fff289df5a47255406e2992d4b69482b3474136a04cb1f",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_26",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Uttar+Pradesh__Uttar+Pradesh+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FUttar+Pradesh%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "2a6dd7e4570b962a63381de6cd4f38d07b28faea63227c67613678e32ec36ccc",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_27",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Uttarakhand__Uttarakhand+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FUttarakhand%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "f4fb66629b6ef82d3fcf98cebf1765acf6ad37cd51535dd17bc0bee6f509f8b1",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_28",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_West+Bengal__West+Bengal+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FWest+Bengal%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "f2d9f388474f4ba2a40b6209554565a735a00ac43d11f834dfd547638f1aa016",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_29",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Andaman+%26++Nicobar+Island+%28UT%29__Andaman+%26+Nicobar+Islands+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FAndaman+%26++Nicobar+Island+%28UT%29%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "127da88b43ddc88dca18d7381470ee318f1d062a35417b2cb9a64cad7313c760",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_30",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Chandigarh+%28UT%29__Chandigarh+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FChandigarh+%28UT%29%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "4f0e7a7446f73eb6658aab6db97447251bdb5b8ad96f018a063253efee634ae3",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_31",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Dadra+Nagar+Haveli+and+Daman+Diu+%28UT%29__Dadra+%26+Nagar+Haveli+and+Daman+%26+Diu+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FDadra+Nagar+Haveli+and+Daman+Diu+%28UT%29%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "f1f24a905cc80dffa2f7c0fcba46c4b0c3ae5de6f94054dcbae15cef1f13688f",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_32",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_NCT+Delhi+%28UT%29__NCT+of+Delhi+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FNCT+Delhi+%28UT%29%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "af3ba754ee3d318c23dbf8794f63285ab5c4ee268789dadf1db58c44c66f0dc9",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_33",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Jammu+%26+Kashmir+%28UT%29__Jammu+and+Kashmir+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FJammu+%26+Kashmir+%28UT%29%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "574146600c08313aaa934370fec499700a000f3391a552c9f774926300356600",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_34",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Ladakh+%28UT%29__Ladakh+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FLadakh+%28UT%29%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "7ea7ee1a9dfa57c8338c053dbca6c3e4a370aa1bb8b631bc238e54ac2c0ca4b3",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_35",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Lakshadweep+%28UT%29__Lakshadweep+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FLakshadweep+%28UT%29%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "897e0a86a42a9f8645d8d4cac0d08968f20ae21a10710f805ce3bbfb92c817cf",
+      "family": "pinned_publication",
+      "id": "nfhs6_state_36",
+      "status": "verified",
+      "url": "https://www.nfhsiips.in/downloadFile.php?link=NFHS-6_StateFact_Puducherry+%28UT%29__Puducherry+Compendium.pdf&path=assets%2Fpublication%2FNFHS-6%2FStateFact%2FPuducherry+%28UT%29%2F"
+    },
+    {
+      "country": "IND",
+      "expected_sha256": "561edf3792d19d9d7f55def564526ee7c9df33267f3847b55be7df783cb1e604",
+      "family": "pinned_publication",
+      "id": "state_OSC",
+      "status": "verified",
+      "url": "https://sansad.in/getFile/annex/271/AU2070_2jjY9p.pdf?source=pqars"
+    },
+    {
+      "country": "MEX",
+      "expected_sha256": "d99a25b21e762cb08ae77ec402dbdfe9398538492a265ecd0ab32155b1caff0b",
+      "family": "pinned_publication",
+      "id": "women_justice_centres",
+      "status": "not_modified",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/cjm/cjm2025_RR.pdf"
+    }
+  ],
+  "wdi_release": "unchanged"
+}
