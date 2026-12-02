@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light">
     <meta name="robots" content="noindex, nofollow">
-    <title>Climate Pulse India</title>
-    <meta name="description" content="District forecasts, field reports, and historical evaluation for India.">
-    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-Xnfpn9eZ.js"></script>
-    <link rel="stylesheet" crossorigin href="/climate-pulse-india-pages/assets/index-CLn1ZNsV.css">
+    <title>Climate Pulse</title>
+    <meta name="description" content="District climate forecasts, maternal heat exposure and field verification. Explore India, Nigeria and Mexico.">
+    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-BFH1ICft.js"></script>
+    <link rel="stylesheet" crossorigin href="/climate-pulse-india-pages/assets/index-COvd9qrO.css">
   </head>
   <body>
     <header class="masthead">
       <div class="shell masthead-inner">
         <div class="brand"><span class="brand-icon" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none"><path d="M3 17h7l4-8 4 15 4-7h7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span><span>Climate Pulse <span class="brand-country">India</span></span></div>
+        </span><span>Climate Pulse</span></div>
         <span id="user-id" class="user-label" hidden></span>
         <button type="button" id="sign-out" class="outline-button" hidden>Sign out</button>
       </div>
@@ -27,7 +27,6 @@
           <a href="#maternal-heat" data-app-route>Maternal Heat</a>
           <a href="#field-reports" data-app-route>Field Review</a>
         </nav>
-        <a class="methods-nav" href="./country-heat.html">Nigeria &amp; Mexico</a>
         <a class="methods-nav" href="#historical-evaluation" data-app-route>Methods &amp; Evaluation</a>
       </div>
       <section id="field-reports" hidden>
@@ -53,6 +52,31 @@
         <details class="panel archived-evaluation"><summary>Full historical evaluation and methods</summary><article class="report-content history-content" id="history-content">Loading evaluation…</article></details>
       </section>
       <div id="national-section">
+      <div id="maternal-country-control" class="maternal-country-control" hidden>
+        <label for="maternal-country">Country</label>
+        <select id="maternal-country"><option value="IND">India</option><option value="NGA">Nigeria</option><option value="MEX">Mexico</option></select>
+      </div>
+      <section id="country-pilot" aria-labelledby="pilot-heading" hidden>
+        <div class="page-intro">
+          <div><p class="eyebrow" id="pilot-country-label"></p><h1 id="pilot-heading">Maternal Heat</h1></div>
+          <dl class="forecast-meta" aria-label="Forecast calendar"><div><dt>GEFS initialized</dt><dd>1 Dec 2026 · 00 UTC</dd></div><div><dt>14-day target window</dt><dd>1–15 Dec 2026 (exclusive)</dd></div></dl>
+        </div>
+        <p id="pilot-summary" role="status"></p>
+        <div class="pilot-workspace">
+          <section class="map-card panel" aria-labelledby="pilot-map-title">
+            <header class="card-header"><div><h2 id="pilot-map-title">Estimated heat-exposed women aged 15–49</h2></div></header>
+            <svg id="pilot-map" role="img" aria-label="Persistent heat exposure by location"></svg>
+            <div id="pilot-legend" aria-label="Estimated number of women and coverage status"></div>
+          </section>
+          <aside class="panel pilot-inspector">
+            <label class="control-set"><span class="control-label" id="pilot-unit"></span><select id="pilot-district"></select></label>
+            <div id="pilot-detail" aria-live="polite"></div>
+            <a id="pilot-download" download hidden>Download results (CSV)</a>
+            <details class="pilot-methods"><summary>Data &amp; methods</summary><p>Each of 31 GEFS members identifies three consecutive hot days reaching 30°C and exceeding the local seasonal 90th percentile from CPC 2024. Each member counts overlapping footprints once. Expected exposure is weighted by WorldPop 2025 women aged 15–49. Areas with less than 90% population coverage appear separately. Local observational validation is pending.</p><p>Sources · NOAA GEFS and CPC, WorldPop R2025A and geoBoundaries.</p></details>
+          </aside>
+        </div>
+      </section>
+      <div id="india-workspace">
       <section class="login" id="access">
         <div class="login-illustration" aria-hidden="true">
           <svg viewBox="0 0 160 140" fill="none"><path d="M18 99h124M18 73h124M18 47h124M43 25v99M69 25v99M95 25v99M121 25v99" stroke="currentColor" opacity=".19"/><path d="M18 91l25-18 26 14 26-40 26 14 21-29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="95" cy="47" r="5" fill="currentColor"/></svg>
@@ -126,7 +150,8 @@
         </details>
           </section>
         </div>
-        <footer class="page-footer"><span>Climate Pulse India · Forecast release <span id="release"></span></span><a id="legacy" target="_blank" rel="noopener">Original Experience ↗</a></footer>
+        <footer class="page-footer"><span>Climate Pulse · India forecast release <span id="release"></span></span><a id="legacy" target="_blank" rel="noopener">Original Experience ↗</a></footer>
+      </div>
       </div>
       </div>
     </main>
