@@ -7,8 +7,8 @@
     <meta name="robots" content="noindex, nofollow">
     <title>Climate Pulse</title>
     <meta name="description" content="Maternal heat exposure, hospital access, sexual and reproductive health, and protection services in India, Mexico and Nigeria.">
-    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-B_bvkyA4.js"></script>
-    <link rel="stylesheet" crossorigin href="/climate-pulse-india-pages/assets/index-BkIdrM9E.css">
+    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-B5LRJBK7.js"></script>
+    <link rel="stylesheet" crossorigin href="/climate-pulse-india-pages/assets/index-CehP58W5.css">
   </head>
   <body>
     <header class="masthead">
@@ -23,10 +23,10 @@
     <main class="shell">
       <div class="app-navigation">
         <nav class="section-nav" aria-label="Climate Pulse sections">
-          <a href="#monitoring-map" id="monitoring-home" data-app-route aria-current="page">Monitoring Map</a>
-          <a href="#field-reports" data-app-route>Field Review</a>
+          <a href="#map/IND" id="monitoring-home" data-app-route aria-current="page">Map</a>
+          <a href="#field-review" data-app-route>Field Review</a>
+          <a href="#methods-data" data-app-route>Methods &amp; Data</a>
         </nav>
-        <a class="methods-nav" href="#historical-evaluation" data-app-route>Methods &amp; Evaluation</a>
       </div>
       <section id="field-reports" hidden>
         <div class="page-intro"><h1>Verification Tasks</h1></div>
@@ -46,20 +46,23 @@
         </section>
       </section>
       <section id="historical-evaluation" hidden>
-        <div class="page-intro"><div><p class="eyebrow">MODEL EVIDENCE</p><h1>Methods &amp; Evaluation</h1></div></div>
+<div id="methods-map-context"></div><details class="panel report-content"><summary>Active map sources and indicator method</summary><p id="world-indicator-method"></p><div id="world-sources"></div></details>
+        <div class="page-intro"><div><p class="eyebrow">MODEL EVIDENCE</p><h1>Methods &amp; Data</h1></div></div>
         <section class="panel report-content" aria-labelledby="safe-futures-evidence">
           <h2 id="safe-futures-evidence">Safe Futures evidence</h2>
           <p>Use Maternal Heat to identify where heat and limited hospital access overlap. Use SRHR &amp; Protection to compare family planning, maternal care, violence and harmful practices at the level measured by each survey, including child marriage and female genital mutilation in Nigeria. National trends provide context for rights-based service planning.</p>
           <p><a class="outline-button" id="safe-futures-exchange" href="./track2/safe-futures-gis.zip" download>Download GIS layers and source tables</a></p>
           <p><a class="outline-button" id="pdp-arcgis-download" href="./climate_pulse_pdp_arcgis_pack.zip" download>Download PDP+ / ArcGIS pack · 3,966 WGS84 areas</a></p>
           <p class="audit-checksum">SHA-256 <code>a4821245fc66582e4ba74a1fcb7a12e1dc0def844066c8b5af41416e3ecee885</code></p>
-          <details id="offline-audit-evidence"><summary>Ranking sensitivity and DIOS recall audit</summary>
+          <details id="offline-audit-evidence"><summary>E2SFCA sensitivity · 5 December 2026</summary><div id="india-shortlist-audit"></div>
             <p>India, 5 December 2026 · 14-day forecast. Q25 and continuous Q50 rankings share 15 of 20 districts (Jaccard 0.600) and 42 of 50 (0.724). Dungarpur has 159,832 estimated heat-exposed women on grids with E2SFCA between Q25 and 0.40.</p>
             <p>Recorded beds or bed bands cover 250 / 6,601 hospitals. Within-state NFHS-6 comparisons estimate institutional delivery at −1.73 percentage points (95% interval −4.03 to +0.57) and ANC4+ at −3.43 (−6.92 to +0.06) for low-access districts. Both intervals include zero.</p>
+          </details><details id="dios-audit-evidence"><summary>DIOS evidence and dropped-link audit</summary><details id="dios-research"><summary>Retrospective DIOS model comparison</summary><div id="dios-research-content"></div></details>
             <p>DIOS has 215 district–article links. One passes the headline evidence rule, for Kallakurichi. Of 214 dropped links, 202 lack the district name in the headline, 5 trigger the uncertainty guard, and 7 fail the event pattern.</p>
             <p>The project owner's manual audit, reported 8 December 2026, classifies the other 12 links as non-incidents: 4 awareness or positive programs, 3 state policy or dateline links, 1 historical anniversary and 4 links to global UN commentary. Seven have headline district matches. The other five trigger the earlier uncertainty guard. Kallakurichi's source-text match awaits independent event confirmation.</p>
             <p>The GIS pack preserves the audited editions: India 5 December and Mexico/Nigeria 1 December 2026. Geometry and schema validation passed; ArcGIS/PDP+ tenant import awaits organizational access. <a href="./model-evidence.json">Download evidence and provenance (JSON)</a></p>
           </details>
+<details id="pdfm-audit-evidence"><summary>PDFM v2.1 · Logit, placebo and coverage</summary><p>Dual-modal geographic context and retrospective diagnostics; allowed_for_ranking=false. Logit-bounded estimates, pregnancy-denominator controls and 50 shuffled/random embedding placebo repetitions are research checks. The 23 districts below 80% digital population coverage retain physical-access and survey context.</p><div id="pdfm-audit-values"></div><a href="./model-evidence.json">Full recorded evaluation and provenance</a></details>
           <details><summary>Coverage and validation</summary>
             <dl class="model-deployment">
               <div><dt>Local geography</dt><dd>The data package contains 735 Indian districts, 2,457 Mexican municipal areas and 774 Nigerian local government areas on the forecast boundaries. It includes measured Indian district survey values, state survey estimates, aggregate protection service registers and national trends.</dd></div>
@@ -71,17 +74,8 @@
             <p><a href="https://www.unfpa.org/sites/default/files/board-documents/main-document/UNFPA%20Strategic%20Plan%202026-2029%20-%20FINAL%20-%2014Jul25.pdf" target="_blank" rel="noopener">UNFPA Strategic Plan 2026–2029</a> · <a href="https://pdp.unfpa.org/Popinthackathon/#tracks" target="_blank" rel="noopener">Hackathon deliverables</a></p>
           </details>
         </section>
-        <section class="panel report-content model-evidence" id="model-evidence" aria-label="Deployed model and research evaluation" aria-live="polite">Loading model evidence…</section>
-        <details class="panel archived-evaluation"><summary>Full historical evaluation and methods</summary><article class="report-content history-content" id="history-content">Loading evaluation…</article></details>
-      </section>
-      <div id="national-section">
-      <nav id="monitoring-views" aria-label="Monitoring map view">
-        <a href="#maternal-heat" id="view-maternal">Maternal Heat</a>
-        <a href="#srhr-protection" id="view-srhr">SRHR &amp; Protection</a>
-      </nav>
-      <div id="maternal-world-workspace" hidden><p role="status">Loading the global heat map…</p></div>
-      <div id="india-workspace" hidden>
-      <a id="world-heat-return" class="text-button" href="#maternal-heat/IND" hidden>Return to monitoring map</a>
+        <details class="panel report-content"><summary>Forecast models and retrospective evaluation</summary><section class="model-evidence" id="model-evidence" aria-label="Deployed model and research evaluation" aria-live="polite">Loading model evidence…</section></details>
+        <details class="panel report-content" id="methods-cases"><summary>Historical cases · Odisha FRU and India multi-hazard</summary><p><a href="#methods-data?case=odisha-fru">Odisha registered FRU</a> · <a href="#methods-data?case=india-multihazard">India multi-hazard analysis</a> · <a href="#methods-data?case=country-context">Country survey context</a></p>      <div id="india-workspace" hidden>
       <section class="login" id="access">
         <div class="login-illustration" aria-hidden="true">
           <svg viewBox="0 0 160 140" fill="none"><path d="M18 99h124M18 73h124M18 47h124M43 25v99M69 25v99M95 25v99M121 25v99" stroke="currentColor" opacity=".19"/><path d="M18 91l25-18 26 14 26-40 26 14 21-29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="95" cy="47" r="5" fill="currentColor"/></svg>
@@ -126,7 +120,7 @@
             <button class="outline-button" type="submit">Open district context</button>
           </form>
         </details>
-        <div id="maternal-workspace-tabs" class="workspace-tabs" role="tablist" aria-label="Maternal Heat workspace" hidden><button type="button" id="workspace-tab-map" role="tab" aria-controls="map-panel" aria-selected="true" data-pane="map">Map</button><button type="button" id="workspace-tab-list" role="tab" aria-controls="priority-panel" aria-selected="false" tabindex="-1" data-pane="list">Priority List</button><button type="button" id="workspace-tab-details" role="tab" aria-controls="details-drawer" aria-selected="false" tabindex="-1" data-pane="details">Details</button></div>
+        <div id="maternal-workspace-tabs" class="workspace-tabs" role="tablist" aria-label="Maternal Heat workspace" hidden><button type="button" id="workspace-tab-map" role="tab" aria-controls="map-panel" aria-selected="true" data-pane="map">Map</button><button type="button" id="workspace-tab-list" role="tab" aria-controls="priority-panel" aria-selected="false" tabindex="-1" data-pane="list">Priority List</button><button type="button" id="workspace-tab-details" role="tab" aria-controls="district-drawer" aria-selected="false" tabindex="-1" data-pane="details">Details</button></div>
         <div class="workspace">
           <section id="map-panel" class="map-card panel" aria-label="National forecast map">
             <header class="card-header"><div><h2 id="map-heading">District forecast</h2><p id="map-subtitle"></p></div><span class="coverage-tag" id="coverage-tag">735 districts</span></header>
@@ -145,19 +139,27 @@
             <div class="ranking-scroll"><table class="rank-table"><thead><tr><th scope="col" id="rank-column-header">Rank</th><th scope="col" id="district-column-header">District / State</th><th scope="col" id="metric-header">Exposure</th></tr></thead><tbody id="priority-list"></tbody></table></div>
             <div class="rank-footer" id="rank-footer">Select a district to locate it on the map.</div>
           </section>
-          <section id="details-drawer" class="details-card panel" aria-labelledby="details-heading" tabindex="-1">
-            <header class="card-header"><div><p class="eyebrow">DISTRICT DETAILS</p><h2 id="details-heading">Select a district</h2></div><div class="details-buttons"><button id="clear-district" type="button" class="outline-button" hidden>Clear selection</button><button id="close-details" type="button" class="outline-button" aria-label="Close district details" hidden>Close</button></div></header>
-            <div id="district-details"><p class="details-placeholder">Choose a district on the map or in the ranking to view its forecast, population indicators, and evidence.</p></div>
-        <details class="panel readiness" id="maternal-readiness" hidden>
-          <summary>Preparedness checks</summary>
-          <p><a href="https://www.who.int/publications/i/item/9789240125063">WHO maternal, newborn and child health heat indicators ↗</a></p>
-          <div id="readiness-indicators">Select a district to review preparedness checks.</div>
-        </details>
-          </section>
+
         </div>
         <footer class="page-footer"><span>Climate Pulse · India forecast release <span id="release"></span></span><a id="legacy" target="_blank" rel="noopener">Original Experience ↗</a></footer>
       </div>
       </div>
+</details>
+        <details class="panel archived-evaluation"><summary>Full historical evaluation and methods</summary><article class="report-content history-content" id="history-content">Loading evaluation…</article></details>
+      </section>
+<aside id="district-drawer" class="shared-district-drawer panel" role="dialog" aria-labelledby="details-heading" tabindex="-1" hidden>
+<header class="drawer-header"><h2 id="details-heading">District details</h2><button id="clear-district" class="outline-button" hidden>Clear selection</button><button id="drawer-expand" class="outline-button" aria-expanded="false">Expand</button><button id="close-details" class="outline-button">Close</button></header>
+<section aria-labelledby="drawer-find-heading"><h3 id="drawer-find-heading">Find &amp; Measure</h3><div id="district-details" aria-live="polite"></div><p id="drawer-digital-coverage" class="coverage-tag" hidden></p></section>
+<section aria-labelledby="drawer-context-heading"><h3 id="drawer-context-heading">Baseline &amp; Context</h3><div id="drawer-context"></div></section>
+<section aria-labelledby="drawer-act-heading"><h3 id="drawer-act-heading">Act</h3><div id="drawer-act"></div>        <details class="panel readiness" id="maternal-readiness" hidden>
+          <summary>Preparedness checks</summary>
+          <p><a href="https://www.who.int/publications/i/item/9789240125063">WHO maternal, newborn and child health heat indicators ↗</a></p>
+          <div id="readiness-indicators">Select a district to review preparedness checks.</div>
+        </details>
+</section>
+</aside>
+      <div id="national-section">
+      <div id="maternal-world-workspace" hidden><p role="status">Loading the global heat map…</p></div>
       </div>
     </main>
   </body>
