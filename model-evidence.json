@@ -2425,5 +2425,146 @@
     "crs": "EPSG:4326",
     "india_issue_utc": "2026-12-05T00:00:00Z",
     "status": "Offline geometry and schema validation passed; tenant import pending"
+  },
+  "pdfm_regime_audit": {
+    "schema_version": 1,
+    "title": "PDFM: when survey information is missing",
+    "allowed_for_ranking": false,
+    "evaluation": "retrospective_spatial_evaluation",
+    "pdfm_snapshot_date": "2026-10-01",
+    "survey_reference_years": "2023–2024",
+    "primary_districts": 684,
+    "rows": [
+      {
+        "regime": "A_unsurveyed_state",
+        "scenario": "Unsurveyed state",
+        "target": "anc4_plus",
+        "target_label": "ANC4+",
+        "comparison": "Geography + access → PDFM",
+        "baseline_mae_pp": 16.8508106255006,
+        "candidate_mae_pp": 10.435488065223216,
+        "delta_mae_pp": -6.415322560277384,
+        "delta_ci95_pp": [
+          -9.22330585702939,
+          -3.4738315172489926
+        ],
+        "n": 684
+      },
+      {
+        "regime": "A_unsurveyed_state",
+        "scenario": "Unsurveyed state",
+        "target": "institutional_delivery",
+        "target_label": "Institutional delivery",
+        "comparison": "Geography + access → PDFM",
+        "baseline_mae_pp": 7.384840231088657,
+        "candidate_mae_pp": 5.109180442727965,
+        "delta_mae_pp": -2.2756597883606915,
+        "delta_ci95_pp": [
+          -3.5622556539490815,
+          -0.9101871554700998
+        ],
+        "n": 684
+      },
+      {
+        "regime": "A_unsurveyed_state",
+        "scenario": "Unsurveyed state",
+        "target": "child_marriage",
+        "target_label": "Child marriage",
+        "comparison": "Geography + access → PDFM",
+        "baseline_mae_pp": 8.560812226638685,
+        "candidate_mae_pp": 7.2768518046530835,
+        "delta_mae_pp": -1.2839604219856013,
+        "delta_ci95_pp": [
+          -2.676176482584705,
+          -0.04638135186208354
+        ],
+        "n": 683
+      },
+      {
+        "regime": "B_missing_30pct",
+        "scenario": "Partial survey · 30% missing",
+        "target": "anc4_plus",
+        "target_label": "ANC4+",
+        "comparison": "Spatial IDW → Spatial + PDFM",
+        "baseline_mae_pp": 8.879345960191326,
+        "candidate_mae_pp": 8.565934992606692,
+        "delta_mae_pp": -0.3658744595793489,
+        "delta_ci95_pp": [
+          -0.6646869275503557,
+          -0.03102707025262081
+        ],
+        "n": 670
+      },
+      {
+        "regime": "B_missing_50pct",
+        "scenario": "Partial survey · 50% missing",
+        "target": "anc4_plus",
+        "target_label": "ANC4+",
+        "comparison": "Spatial IDW → Spatial + PDFM",
+        "baseline_mae_pp": 9.030693857540175,
+        "candidate_mae_pp": 8.650294035230981,
+        "delta_mae_pp": -0.43380430680779375,
+        "delta_ci95_pp": [
+          -0.720392745777889,
+          -0.11749001892830949
+        ],
+        "n": 684
+      },
+      {
+        "regime": "C_known_state_mean",
+        "scenario": "Known state mean",
+        "target": "anc4_plus",
+        "target_label": "ANC4+",
+        "comparison": "District raw logit → Within-state demeaned",
+        "baseline_mae_pp": 8.111310849565479,
+        "candidate_mae_pp": 8.252941193329685,
+        "delta_mae_pp": 0.14163034376420625,
+        "delta_ci95_pp": [
+          -0.15400197566613763,
+          0.4345326490648581
+        ],
+        "n": 684
+      },
+      {
+        "regime": "C_known_state_mean",
+        "scenario": "Known state mean",
+        "target": "institutional_delivery",
+        "target_label": "Institutional delivery",
+        "comparison": "District raw logit → Within-state demeaned",
+        "baseline_mae_pp": 3.4238512544881035,
+        "candidate_mae_pp": 3.3111761051016706,
+        "delta_mae_pp": -0.11267514938643378,
+        "delta_ci95_pp": [
+          -0.2919371886915583,
+          0.09867613443294337
+        ],
+        "n": 684
+      },
+      {
+        "regime": "C_known_state_mean",
+        "scenario": "Known state mean",
+        "target": "unmet_need_fp",
+        "target_label": "Unmet need for family planning",
+        "comparison": "District raw logit → Within-state demeaned",
+        "baseline_mae_pp": 2.0109789040171178,
+        "candidate_mae_pp": 2.036012767244691,
+        "delta_mae_pp": 0.025033863227573453,
+        "delta_ci95_pp": [
+          -0.08114724188860278,
+          0.12551143111948745
+        ],
+        "n": 684
+      }
+    ],
+    "source_report": "outputs/pdfm_v21_regimes/regime_report.json",
+    "source_report_sha256": "4deb01b57b8c21915523ece721f40a4668c855d0e6e193393e75d7b12d110612",
+    "notes": [
+      "Unsurveyed states: five state-grouped folds, with no held-out state mean supplied. ANC4+, institutional delivery and child marriage improve over geography + hospital access; unmet family-planning need does not show a reliable gain.",
+      "Partial surveys: ten repeated stratified holdouts per missing fraction. Displayed MAE averages runs; paired CIs first average repeated errors per district, then resample states. Spatial + PDFM improves ANC4+ over spatial interpolation.",
+      "Known state means: within-state demeaning does not reliably improve the district-supervised raw model for the three primary targets. The earlier SAE model used state-aggregate supervision, a different information setting.",
+      "NFHS-5 baseline ceiling (separate prior audit): With NFHS-5 available, no broad stable improvement. This is not a new NFHS-5 experiment or a mathematical ceiling.",
+      "95% intervals are paired state-cluster bootstrap intervals, unadjusted for multiple comparisons. Negative MAE differences favour the candidate. Primary comparisons use 684 districts; child marriage uses 683 valid-label districts.",
+      "Retrospective only: October 2026 PDFM postdates NFHS-6 (2023–2024). These results do not validate real-time nowcasting and are not used in Priority District ranking."
+    ]
   }
 }
