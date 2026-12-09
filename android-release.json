@@ -1,12 +1,12 @@
 {
-  "version": "6.7.2",
+  "version": "6.7.3",
   "package": "org.climatepulse.india.connected",
-  "file": "climate-pulse-field-review-6.7.2.apk",
+  "file": "climate-pulse-field-review-6.7.3.apk",
   "bytes": 427078,
-  "sha256": "c5e14cf07c9b61844ec2c7fdd660d100a9aa2bebf0cd48ded07a21744964658a",
+  "sha256": "5e81ed076e81bad55f8d20f20053f4b6e269a152921fea914714ad90c4bb6525",
   "signature": "Disposable demonstration certificate; existing production signing key unavailable; in-place upgrade not verified",
   "public_oauth_configured": true,
-  "acceptance_scope": "LOGIN_FREE_LOCAL_DEMO_NO_CLOUD_WRITES",
-  "app_cloud_submission": "NOT_RUN_USER_SCOPE",
-  "demo_mode": true
+  "acceptance_scope": "PUBLIC_BROWSING_ARCGIS_REQUIRED_FOR_SUBMISSION_REVIEW",
+  "app_cloud_submission": "NOT_RUN_NO_CLOUD_WRITES",
+  "demo_mode": false
 }
