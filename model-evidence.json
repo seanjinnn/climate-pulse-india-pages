@@ -1,32 +1,32 @@
 {
   "current": {
-    "release_id": "IND-2026-12-15",
-    "issue_utc": "2026-12-15T00:00:00Z",
+    "release_id": "IND-2026-12-16",
+    "issue_utc": "2026-12-16T00:00:00Z",
     "model_version": "gefs-worldpop-india-impact-pdfm-v3",
     "district_model": "The frozen district queue uses GEFS_SEVERITY (4,410 records).",
     "spatial_model": "Maps show ensemble-mean exposure from the 31-member GEFS hazard footprints over WorldPop 2025 constrained R2025A.",
     "pdfm_status": "Not applied to the operational ranking. 0 of 4,410 records have PDFM-corrected exposure.",
-    "note": "PDFM exposure eligibility is recorded as FORECAST_UNAVAILABLE (296), VECTOR_NOT_ISSUE_QUALIFIED (4,114). The 2025 results below describe the retrospective evaluation.",
+    "note": "PDFM exposure eligibility is recorded as FORECAST_UNAVAILABLE (292), VECTOR_NOT_ISSUE_QUALIFIED (4,118). The 2025 results below describe the retrospective evaluation.",
     "record_count": 4410,
     "district_count": 735,
     "pdfm_corrected_records": 0,
     "pdfm_status_counts": {
-      "VECTOR_NOT_ISSUE_QUALIFIED": 4114,
-      "FORECAST_UNAVAILABLE": 296
+      "VECTOR_NOT_ISSUE_QUALIFIED": 4118,
+      "FORECAST_UNAVAILABLE": 292
     },
-    "generated_at_utc": "2026-12-17T06:36:09.805145+00:00",
-    "sealed_sha256": "1616fa3b36b4ec406a7f172178e0c7fff525910f3075289a3c7af2a6e1cea48c",
+    "generated_at_utc": "2026-12-17T15:36:02.115993+00:00",
+    "sealed_sha256": "d08b8155527b040cf0e9235dc87331e82c7ca08c8d6b65d23fa95fc85be322e9",
     "windows": [
       {
         "horizon_days": 14,
-        "start": "2026-12-15",
-        "end_exclusive": "2026-12-29",
+        "start": "2026-12-16",
+        "end_exclusive": "2026-12-30",
         "definition": "CONTINUOUS_FROM_INIT"
       },
       {
         "horizon_days": 28,
-        "start": "2026-12-15",
-        "end_exclusive": "2027-01-12",
+        "start": "2026-12-16",
+        "end_exclusive": "2027-01-13",
         "definition": "CONTINUOUS_FROM_INIT"
       }
     ]
@@ -213,14 +213,14 @@
     "interaction_implementation": "../Climate Pulse PDFM Interaction/pdfm_interaction.py",
     "temporal_split": "../Climate Pulse PDFM Exposure/split.json",
     "current_feed": "apps/climate-pulse-national-monitoring/public/latest-forecasts.json",
-    "current_manifest": "outputs/operational/IND-2026-12-15/manifest.json",
-    "current_records": "outputs/operational/IND-2026-12-15/national_admin2.csv",
+    "current_manifest": "outputs/operational/IND-2026-12-16/manifest.json",
+    "current_records": "outputs/operational/IND-2026-12-16/national_admin2.csv",
     "current_map_export": "scripts/refresh_operational_feed.py:display"
   },
   "evidence_sha256": {
     "archived_interaction_metrics.csv": "cbacc1b4cca5a94d249d537da56cf49d12ac9954678a3d093f6d88f30238f0d4",
     "registered_test.csv": "7ec029985d7d25fd47edda3704816060eb9936758300018db309486fe3e661a0",
-    "national_admin2.csv": "1616fa3b36b4ec406a7f172178e0c7fff525910f3075289a3c7af2a6e1cea48c"
+    "national_admin2.csv": "d08b8155527b040cf0e9235dc87331e82c7ca08c8d6b65d23fa95fc85be322e9"
   },
   "pdfm_research": {
     "pdfm_model_version": "v2.1",
