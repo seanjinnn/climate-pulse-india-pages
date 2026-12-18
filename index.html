@@ -7,7 +7,7 @@
     <meta name="robots" content="noindex, nofollow">
     <title>Climate Pulse</title>
     <meta name="description" content="Maternal heat exposure, hospital access, sexual and reproductive health, and protection services in India, Mexico and Nigeria.">
-    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-Du59RpSj.js"></script>
+    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-CurNNKYw.js"></script>
     <link rel="stylesheet" crossorigin href="/climate-pulse-india-pages/assets/index-CehP58W5.css">
   </head>
   <body>
@@ -68,6 +68,12 @@
             <p>The GIS pack preserves the audited editions: India 5 December and Mexico/Nigeria 1 December 2026. Geometry and schema validation passed; ArcGIS/PDP+ tenant import awaits organizational access. <a href="./model-evidence.json">Download evidence and provenance (JSON)</a></p>
           </details>
 <details id="pdfm-audit-evidence"><summary>PDFM v2.1 · Logit, placebo and coverage</summary><p>Dual-modal geographic context and retrospective diagnostics; allowed_for_ranking=false. Logit-bounded estimates, pregnancy-denominator controls and 50 shuffled/random embedding placebo repetitions are research checks. The 23 districts below 80% digital population coverage retain physical-access and survey context.</p><div id="pdfm-audit-values"></div><a href="./model-evidence.json">Full recorded evaluation and provenance</a></details>
+          <details><summary>Reading the map and priority lists</summary>
+            <p>Priority lists compare areas within each country with at least 90% of mapped women assessed for the selected measure. Ties share a rank, including at the cutoff. Areas with limited or missing evidence remain available in Data gaps. Heat counts of zero carry no priority rank. National summaries include all assessed cells.</p>
+            <p>Share means the estimated number affected divided by all women aged 15–49 assessed for that measure. Hospital availability (E2SFCA) compares nearby hospital supply with population demand. Limited access means below the country’s population-weighted 25th percentile. A journey over one hour is a separate measure. Historical listings cannot confirm maternity care or opening hours.</p>
+            <p>India road version OD60 v1 uses the shortest documented journey from the original routes and the national 60-minute hospital matrix. Where neither provides a route, travel time remains unknown. The map uses the PDP display extent for India. District statistics and lists retain the full reporting geography.</p>
+            <p>Both windows start on the issue date. Heat requires at least three consecutive days at or above 30°C and above the local seasonal 90th percentile. The operational reference uses CPC 2024. In a separate 16 December 2026 check, adding 2025 to the reference kept 16 of the 20 leading areas in India, 16 in Mexico and 14 in Nigeria for the 14-day overlap count. This tests sensitivity to the reference period, not forecast accuracy.</p>
+          </details>
           <details><summary>Coverage and validation</summary>
             <dl class="model-deployment">
               <div><dt>Local geography</dt><dd>The data package contains 735 Indian districts, 2,457 Mexican municipal areas and 774 Nigerian local government areas on the forecast boundaries. It includes measured Indian district survey values, state survey estimates, aggregate protection service registers and national trends.</dd></div>
@@ -154,14 +160,14 @@
       </section>
 <aside id="district-drawer" class="shared-district-drawer panel" role="dialog" aria-labelledby="details-heading" tabindex="-1" hidden>
 <header class="drawer-header"><h2 id="details-heading">District details</h2><button id="clear-district" class="outline-button" hidden>Clear selection</button><button id="drawer-expand" class="outline-button" aria-expanded="false">Expand</button><button id="close-details" class="outline-button">Close</button></header>
-<section aria-labelledby="drawer-find-heading"><h3 id="drawer-find-heading">Find &amp; Measure</h3><div id="district-details" aria-live="polite"></div><p id="drawer-digital-coverage" class="coverage-tag" hidden></p></section>
-<section aria-labelledby="drawer-context-heading"><h3 id="drawer-context-heading">Baseline &amp; Context</h3><div id="drawer-context"></div></section>
+<section aria-labelledby="drawer-find-heading"><h3 id="drawer-find-heading">Find &amp; Measure</h3><div id="district-details" aria-live="polite"></div></section>
 <section aria-labelledby="drawer-act-heading"><h3 id="drawer-act-heading">Act</h3><div id="drawer-act"></div>        <details class="panel readiness" id="maternal-readiness" hidden>
           <summary>Preparedness checks</summary>
           <p><a href="https://www.who.int/publications/i/item/9789240125063">WHO maternal, newborn and child health heat indicators ↗</a></p>
           <div id="readiness-indicators">Select a district to review preparedness checks.</div>
         </details>
 </section>
+<section aria-labelledby="drawer-context-heading"><h3 id="drawer-context-heading">Baseline &amp; Context</h3><p id="drawer-digital-coverage" class="coverage-tag" hidden></p><div id="drawer-context"></div></section>
 </aside>
       <div id="national-section">
       <div id="maternal-world-workspace" hidden><p role="status">Loading the global heat map…</p></div>
