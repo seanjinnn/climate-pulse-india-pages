@@ -1,12 +1,34 @@
 {
-  "version": "6.7.3",
+  "version": "6.7.4",
   "package": "org.climatepulse.india.connected",
-  "file": "climate-pulse-field-review-6.7.3.apk",
-  "bytes": 427078,
-  "sha256": "5e81ed076e81bad55f8d20f20053f4b6e269a152921fea914714ad90c4bb6525",
-  "signature": "Disposable demonstration certificate; existing production signing key unavailable; in-place upgrade not verified",
+  "file": "climate-pulse-field-review-6.7.4.apk",
+  "bytes": 443462,
+  "sha256": "f040e06520db15492eafdefe22fe9303223c2314576c9fe7a2b6c43ee9ba6088",
+  "signature": "Climate Pulse Field Review signing certificate. Earlier builds used a different certificate and cannot be upgraded in place.",
   "public_oauth_configured": true,
   "acceptance_scope": "PUBLIC_BROWSING_ARCGIS_REQUIRED_FOR_SUBMISSION_REVIEW",
   "app_cloud_submission": "NOT_RUN_NO_CLOUD_WRITES",
-  "demo_mode": false
+  "demo_mode": false,
+  "version_code": 23,
+  "signing_certificate_sha256": "e11f5342a5606e5c38647b8895afe8f8b9ffbee524795b8d2ff12aa49d1ab1a6",
+  "forecast_issue": "2026-12-18 00:00 UTC",
+  "windows": {
+    "14": {
+      "release": "IND-2026-12-18",
+      "issue": "2026-12-18 00:00 UTC",
+      "start": "2026-12-18",
+      "end": "2027-01-01",
+      "sealedSha256": "199a6f10bfab9acd1c5ac1199c42b573098dc630b6b6c8f4e102dd041a107017",
+      "windowDefinition": "CONTINUOUS_FROM_INIT"
+    },
+    "28": {
+      "release": "IND-2026-12-18",
+      "issue": "2026-12-18 00:00 UTC",
+      "start": "2026-12-18",
+      "end": "2027-01-15",
+      "sealedSha256": "199a6f10bfab9acd1c5ac1199c42b573098dc630b6b6c8f4e102dd041a107017",
+      "windowDefinition": "CONTINUOUS_FROM_INIT"
+    }
+  },
+  "source_publication_sha256": "6926f991a2fb72e015fc5f2ac1e917853e3b4632c38a942a9bb18ba29e45f7f1"
 }

@@ -7,8 +7,8 @@
     <meta name="robots" content="noindex, nofollow">
     <title>Climate Pulse</title>
     <meta name="description" content="Maternal heat exposure, hospital access, sexual and reproductive health, and protection services in India, Mexico and Nigeria.">
-    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-CurNNKYw.js"></script>
-    <link rel="stylesheet" crossorigin href="/climate-pulse-india-pages/assets/index-CehP58W5.css">
+    <script type="module" crossorigin src="/climate-pulse-india-pages/assets/index-VZcV0ov4.js"></script>
+    <link rel="stylesheet" crossorigin href="/climate-pulse-india-pages/assets/index-CU2_Qluv.css">
   </head>
   <body>
     <header class="masthead">
@@ -42,51 +42,64 @@
           <p id="report-status" role="status"></p>
           <div id="report-context" hidden></div>
           <div id="report-records"></div>
-          <div class="field-review-app-links"><p>Submit observations and returned-report corrections from Android using the same verification task ID.</p><a id="download-field-app" class="outline-button" href="https://seanjinnn.github.io/climate-pulse-india-pages/climate-pulse-field-review-6.7.3.apk" download>Android App · 6.7.3</a><a href="./field-review-guide.html">Workflow and installation</a></div>
+          <div class="field-review-app-links"><p>Android · Forecast issued 18 Dec 2026. Use a fresh device for this release. Keep any drafts on your previous installation.</p><a id="download-field-app" class="outline-button" href="./climate-pulse-field-review-6.7.4.apk" download>Android App · 6.7.4</a><a href="./field-review-guide.html">Workflow and installation</a></div>
         </section>
       </section>
       <section id="historical-evaluation" hidden>
-<div id="methods-map-context"></div><details class="panel report-content"><summary>Active map sources and indicator method</summary><p id="world-indicator-method"></p><div id="world-sources"></div></details>
-        <div class="page-intro"><div><p class="eyebrow">MODEL EVIDENCE</p><h1>Methods &amp; Data</h1></div></div>
-        <section class="panel report-content" aria-labelledby="safe-futures-evidence">
-          <h2 id="safe-futures-evidence">Safe Futures evidence</h2>
-          <details id="boundary-method">
-            <summary>Map coverage and reporting areas</summary>
+        <div id="methods-home">
+          <header class="methods-head">
+            <div><h1>Methods &amp; Data</h1><p id="methods-release" aria-live="polite">Loading map coverage…</p></div>
+            <a id="safe-futures-exchange" hidden href="./track2/safe-futures-gis.zip" download>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+              Download 14-day GIS data <span>ZIP</span>
+            </a>
+          </header>
+          <div class="methods-layers panel">
+            <section aria-labelledby="methods-heat">
+              <h2 id="methods-heat"><svg class="heat-symbol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Heat &amp; health</h2>
+              <p>Where could <strong>women aged 15–49</strong> face sustained heat and limited hospital access?</p>
+              <p><strong>Count</strong> estimates how many. <strong>Share</strong> divides that estimate by all women assessed for the selected indicator.</p>
+              <p>We rank areas within each country at <strong id="methods-coverage">90%</strong> coverage or higher.</p>
+            </section>
+            <section aria-labelledby="methods-srhr">
+              <h2 id="methods-srhr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1" fill="white"/><path d="m8 12 2 2 5-5M8 17h8"/></svg>SRHR baseline</h2>
+              <p>Surveys describe sexual and reproductive health and rights for a <strong>specific group and year</strong>.</p>
+              <p>A <strong>state estimate</strong> covers the whole state, even if you select a district. Compare areas in the same survey.</p>
+              <p>Check sample warnings. Missing values stay <strong>unknown</strong>.</p>
+            </section>
+          </div>
+          <section class="methods-coverage panel" aria-labelledby="sources-heading">
+            <h2 id="sources-heading">Coverage by country</h2>
+            <div id="methods-sources" aria-live="polite"></div>
+            <div class="methods-foot">
+              <details id="access-method">
+                <summary>How do heat, low access and travel time differ?</summary>
+                <p><strong>Heat.</strong> For each grid cell, we multiply the WorldPop count of women aged 15–49 by the share of 31 NOAA GEFS forecasts with at least three consecutive days reaching 30°C and exceeding the local seasonal 90th percentile (CPC 2024).</p>
+                <p><strong>Low access.</strong> Each mapped hospital counts equally. Its supply is shared among women within 60 minutes by road, with half weight beyond 30 minutes. This gives a relative supply measure (E2SFCA). Low access means strictly below the country’s population-weighted 25th percentile.</p>
+                <p id="methods-cutoffs"></p>
+                <p><strong>Long journey.</strong> The nearest mapped hospital is over 60 minutes away. The two groups can overlap. Never add the counts. Road times use <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> and exclude unknown routes.</p>
+              </details>
+              <details id="methods-context">
+                <summary>How can I use district comparisons in India?</summary>
+                <p><strong>PDFM v2.1.</strong> Compare a district with five nearby districts or five peers with similar Search or Maps activity (October 2026). Digital comparisons require at least 80% coverage. We never use them to fill missing survey values.</p>
+                <p><strong>DIOS.</strong> Public reports offer leads for verification. A place name alone cannot establish an incident. Neither DIOS nor PDFM changes the priority list.</p>
+              </details>
+              <details id="boundary-method">
+                <summary>Why do some boundaries look different?</summary>
             <p>For India, district colours follow the display extent of the <a href="https://pdp.unfpa.org/#/viewer?indicator=434&amp;column=2269" target="_blank" rel="noopener noreferrer">UNFPA Population Data Portal</a>. Some districts appear partly or entirely uncoloured. Use the district selector to see their available results.</p>
             <p>The <a href="https://services5.arcgis.com/aQMqya7Haac8J82d/arcgis/rest/services/Driver_Tables_6_PROD/FeatureServer/6" target="_blank" rel="noopener noreferrer">PDP country layer</a> is simplified for display. Statistics, rankings and GIS downloads retain the original reporting units. Names and boundaries imply no position on legal status or borders.</p>
           </details>
-          <p>Use Maternal Heat to identify where heat and limited hospital access overlap. Use SRHR &amp; Protection to compare family planning, maternal care, violence and harmful practices at the level measured by each survey, including child marriage and female genital mutilation in Nigeria. National trends provide context for rights-based service planning.</p>
-          <p><a class="outline-button" id="safe-futures-exchange" href="./track2/safe-futures-gis.zip" download>Download GIS layers and source tables</a></p>
-          <p><a class="outline-button" id="pdp-arcgis-download" href="./climate_pulse_pdp_arcgis_pack.zip" download>Download PDP+ / ArcGIS pack · 3,966 WGS84 areas</a></p>
-          <p class="audit-checksum">SHA-256 <code>a4821245fc66582e4ba74a1fcb7a12e1dc0def844066c8b5af41416e3ecee885</code></p>
-          <details id="offline-audit-evidence"><summary>E2SFCA sensitivity · 5 December 2026</summary><div id="india-shortlist-audit"></div>
-            <p>India, 5 December 2026 · 14-day forecast. Q25 and continuous Q50 rankings share 15 of 20 districts (Jaccard 0.600) and 42 of 50 (0.724). Dungarpur has 159,832 estimated heat-exposed women on grids with E2SFCA between Q25 and 0.40.</p>
-            <p>Recorded beds or bed bands cover 250 / 6,601 hospitals. Within-state NFHS-6 comparisons estimate institutional delivery at −1.73 percentage points (95% interval −4.03 to +0.57) and ANC4+ at −3.43 (−6.92 to +0.06) for low-access districts. Both intervals include zero.</p>
-          </details><details id="dios-audit-evidence"><summary>DIOS evidence and dropped-link audit</summary><details id="dios-research"><summary>Retrospective DIOS model comparison</summary><div id="dios-research-content"></div></details>
-            <p>DIOS has 215 district–article links. One passes the headline evidence rule, for Kallakurichi. Of 214 dropped links, 202 lack the district name in the headline, 5 trigger the uncertainty guard, and 7 fail the event pattern.</p>
-            <p>The project owner's manual audit, reported 8 December 2026, classifies the other 12 links as non-incidents: 4 awareness or positive programs, 3 state policy or dateline links, 1 historical anniversary and 4 links to global UN commentary. Seven have headline district matches. The other five trigger the earlier uncertainty guard. Kallakurichi's source-text match awaits independent event confirmation.</p>
-            <p>The GIS pack preserves the audited editions: India 5 December and Mexico/Nigeria 1 December 2026. Geometry and schema validation passed; ArcGIS/PDP+ tenant import awaits organizational access. <a href="./model-evidence.json">Download evidence and provenance (JSON)</a></p>
-          </details>
-<details id="pdfm-audit-evidence"><summary>PDFM v2.1 · Logit, placebo and coverage</summary><p>Dual-modal geographic context and retrospective diagnostics; allowed_for_ranking=false. Logit-bounded estimates, pregnancy-denominator controls and 50 shuffled/random embedding placebo repetitions are research checks. The 23 districts below 80% digital population coverage retain physical-access and survey context.</p><div id="pdfm-audit-values"></div><a href="./model-evidence.json">Full recorded evaluation and provenance</a></details>
-          <details><summary>Reading the map and priority lists</summary>
-            <p>Priority lists compare areas within each country with at least 90% of mapped women assessed for the selected measure. Ties share a rank, including at the cutoff. Areas with limited or missing evidence remain available in Data gaps. Heat counts of zero carry no priority rank. National summaries include all assessed cells.</p>
-            <p>Share means the estimated number affected divided by all women aged 15–49 assessed for that measure. Hospital availability (E2SFCA) compares nearby hospital supply with population demand. Limited access means below the country’s population-weighted 25th percentile. A journey over one hour is a separate measure. Historical listings cannot confirm maternity care or opening hours.</p>
-            <p>India road version OD60 v1 uses the shortest documented journey from the original routes and the national 60-minute hospital matrix. Where neither provides a route, travel time remains unknown. The map uses the PDP display extent for India. District statistics and lists retain the full reporting geography.</p>
-            <p>Both windows start on the issue date. Heat requires at least three consecutive days at or above 30°C and above the local seasonal 90th percentile. The operational reference uses CPC 2024. In a separate 16 December 2026 check, adding 2025 to the reference kept 16 of the 20 leading areas in India, 16 in Mexico and 14 in Nigeria for the 14-day overlap count. This tests sensitivity to the reference period, not forecast accuracy.</p>
-          </details>
-          <details><summary>Coverage and validation</summary>
-            <dl class="model-deployment">
-              <div><dt>Local geography</dt><dd>The data package contains 735 Indian districts, 2,457 Mexican municipal areas and 774 Nigerian local government areas on the forecast boundaries. It includes measured Indian district survey values, state survey estimates, aggregate protection service registers and national trends.</dd></div>
-              <div><dt>Comparing countries</dt><dd>The country maps use a common indicator menu. Check the survey population, year and geography before comparing values. For example, India measures first-trimester antenatal care for the last birth in five years. Nigeria measures the most recent live birth in two years. Grey areas have no estimate for the selected indicator.</dd></div>
-              <div><dt>Updating the data</dt><dd>Fixed rules check publication fingerprints, table headings, geography and survey columns. Changed survey editions require validation before release. National trends use the latest year available for all three countries. <a href="./track2/source-refresh.json">View the latest source checks</a>.</dd></div>
-              <div><dt>Country validation</dt><dd>Field Review supports assignments, observations and review history. Country-office validation of small-area estimates, current referral availability and use within PDP+ await partner confirmation.</dd></div>
-              <div><dt>Research scope</dt><dd>India has PDFM geographic context and DIOS public-source mentions. Displacement warning skill, locally verified GBV events and improvement in DIOS after feedback remain unmeasured. The maps report each survey indicator with its own population and period.</dd></div>
-            </dl>
-            <p><a href="https://www.unfpa.org/sites/default/files/board-documents/main-document/UNFPA%20Strategic%20Plan%202026-2029%20-%20FINAL%20-%2014Jul25.pdf" target="_blank" rel="noopener">UNFPA Strategic Plan 2026–2029</a> · <a href="https://pdp.unfpa.org/Popinthackathon/#tracks" target="_blank" rel="noopener">Hackathon deliverables</a></p>
-          </details>
-        </section>
-        <details class="panel report-content"><summary>Forecast models and retrospective evaluation</summary><section class="model-evidence" id="model-evidence" aria-label="Deployed model and research evaluation" aria-live="polite">Loading model evidence…</section></details>
-        <details class="panel report-content" id="methods-cases"><summary>Historical cases · Odisha FRU and India multi-hazard</summary><p><a href="#methods-data?case=odisha-fru">Odisha registered FRU</a> · <a href="#methods-data?case=india-multihazard">India multi-hazard analysis</a> · <a href="#methods-data?case=country-context">Country survey context</a></p>      <div id="india-workspace" hidden>
+            </div>
+          </section>
+          <section class="methods-action" aria-labelledby="methods-check">
+            <h2 id="methods-check">Before you act</h2>
+            <p>Check routes, opening hours and referral capacity locally. A facility listing cannot confirm current services.</p>
+            <a href="#field-review">Field Review <span aria-hidden="true">→</span></a>
+          </section>
+        </div>
+        <div id="methods-map-context" hidden></div>
+        <div id="methods-cases" hidden>
+          <div id="india-workspace" hidden>
       <section class="login" id="access">
         <div class="login-illustration" aria-hidden="true">
           <svg viewBox="0 0 160 140" fill="none"><path d="M18 99h124M18 73h124M18 47h124M43 25v99M69 25v99M95 25v99M121 25v99" stroke="currentColor" opacity=".19"/><path d="M18 91l25-18 26 14 26-40 26 14 21-29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="95" cy="47" r="5" fill="currentColor"/></svg>
@@ -155,8 +168,7 @@
         <footer class="page-footer"><span>Climate Pulse · India forecast release <span id="release"></span></span><a id="legacy" target="_blank" rel="noopener">Original Experience ↗</a></footer>
       </div>
       </div>
-</details>
-        <details class="panel archived-evaluation"><summary>Full historical evaluation and methods</summary><article class="report-content history-content" id="history-content">Loading evaluation…</article></details>
+        </div>
       </section>
 <aside id="district-drawer" class="shared-district-drawer panel" role="dialog" aria-labelledby="details-heading" tabindex="-1" hidden>
 <header class="drawer-header"><h2 id="details-heading">District details</h2><button id="clear-district" class="outline-button" hidden>Clear selection</button><button id="drawer-expand" class="outline-button" aria-expanded="false">Expand</button><button id="close-details" class="outline-button">Close</button></header>

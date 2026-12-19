@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-02T19:31:06.225896+00:00",
+  "checked_at": "2026-12-19T01:25:06.356205+00:00",
   "counts": {
-    "not_modified": 6,
-    "verified": 42
+    "not_modified": 3,
+    "verified": 45
   },
   "mode": "online",
   "reference_years": {
@@ -16,7 +16,7 @@
       "expected_sha256": "c650d350af769c67e077bf5805b5088cf93ebc59fb0a74551d49e6589e3061ce",
       "family": "pinned_publication",
       "id": "Bases_SSR.zip",
-      "status": "not_modified",
+      "status": "verified",
       "url": "https://conapo.segob.gob.mx/work/models/CONAPO/Datos_Abiertos/SaludSexualyReproductiva/Bases_SSR.zip"
     },
     {
@@ -40,7 +40,7 @@
       "expected_sha256": "001415bfd4df3f1987e1a9b7fe93f76d416fb2fd971f8d33419b2571386eed3f",
       "family": "pinned_publication",
       "id": "ENDIREH_2021.pdf",
-      "status": "not_modified",
+      "status": "verified",
       "url": "https://www.inegi.org.mx/contenidos/programas/endireh/2021/doc/endireh2021_presentacion_ejecutiva.pdf"
     },
     {
@@ -59,10 +59,10 @@
       "url": "https://herstoryourstory.ng/download/2580/?tmstv=1795599864"
     },
     {
-      "active_sha256": "49baf32b4cc1f573e0625b0319fd1fc8845bd36394de86db8c0a5a7029162352",
+      "active_sha256": "0323cf07c22dde8c98b2e8e8455148808d2fd92599a06d44cc26ade66556bc9c",
       "family": "national_demography",
       "id": "SH.STA.MMRT",
-      "source_date": "2026-11-11",
+      "source_date": "2026-12-16",
       "status": "verified",
       "url": "https://api.worldbank.org/v2/country/IND;MEX;NGA/indicator/SH.STA.MMRT?format=json&date=2015:2026&per_page=100&source=2"
     },
@@ -71,22 +71,22 @@
       "expected_sha256": "dcc0b637b2f4a62fde631347f23a3cbe4b5e9ef538411d41c8dce6f7cff7cc62",
       "family": "pinned_publication",
       "id": "SIMS_ENAPEA_2018_2024.pdf",
-      "status": "not_modified",
+      "status": "verified",
       "url": "https://conapo.segob.gob.mx/work/models/CONAPO/Datos_Abiertos/SaludSexualyReproductiva/INF_ResultSIMS_2018_2024_17122024.pdf"
     },
     {
-      "active_sha256": "376cc43ad32070f5ce9fe30e2527a0f94c3dafbb7267a45e42c25c6de7de9cdc",
+      "active_sha256": "435a4eb3f85822e34ce83a2291a699edc1d04f97463f4243b0b01343791a57d3",
       "family": "national_demography",
       "id": "SP.POP.1519.FE.5Y",
-      "source_date": "2026-11-11",
+      "source_date": "2026-12-16",
       "status": "verified",
       "url": "https://api.worldbank.org/v2/country/IND;MEX;NGA/indicator/SP.POP.1519.FE.5Y?format=json&date=2015:2026&per_page=100&source=2"
     },
     {
-      "active_sha256": "974328687b10d702d26eb86b6d203fe96cfa0c23271839772ff2a119301dffee",
+      "active_sha256": "9b90718b85cda079dddec1e986dbcbacc13a05e9a6979f410533939562673179",
       "family": "national_demography",
       "id": "SP.POP.TOTL.FE.IN",
-      "source_date": "2026-11-11",
+      "source_date": "2026-12-16",
       "status": "verified",
       "url": "https://api.worldbank.org/v2/country/IND;MEX;NGA/indicator/SP.POP.TOTL.FE.IN?format=json&date=2015:2026&per_page=100&source=2"
     },
