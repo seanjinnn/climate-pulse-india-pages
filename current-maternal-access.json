@@ -3,20 +3,20 @@
   "default_horizon_days": 14,
   "windows": {
     "14": {
-      "file": "heat-hospital-IND-2026-12-23-14d-od60-v1.json",
-      "sha256": "5c87fe7db90aa06cf1c76d012e527403332647f572ab3ab5665cee3639e801f4",
-      "release_id": "IND-2026-12-23",
-      "issue_utc": "2026-12-23T00:00:00Z",
-      "target_start": "2026-12-23",
-      "target_end_exclusive": "2027-01-06"
+      "file": "heat-hospital-IND-2026-12-24-14d-od60-v1.json",
+      "sha256": "c32906df76eb93e8745a2207bb728937295d8fc4743292037ed60ebbd4192415",
+      "release_id": "IND-2026-12-24",
+      "issue_utc": "2026-12-24T00:00:00Z",
+      "target_start": "2026-12-24",
+      "target_end_exclusive": "2027-01-07"
     },
     "28": {
-      "file": "heat-hospital-IND-2026-12-23-28d-od60-v1.json",
-      "sha256": "5367e948aca963efcd5a97731f33e13ecbc298a257aa52ca56ea3d5903b3fde6",
-      "release_id": "IND-2026-12-23",
-      "issue_utc": "2026-12-23T00:00:00Z",
-      "target_start": "2026-12-23",
-      "target_end_exclusive": "2027-01-20"
+      "file": "heat-hospital-IND-2026-12-24-28d-od60-v1.json",
+      "sha256": "837f59bb172bfebe7d26a61c60d29b6a1e10b7bbcd493c4a3a26bfd6a656bebb",
+      "release_id": "IND-2026-12-24",
+      "issue_utc": "2026-12-24T00:00:00Z",
+      "target_start": "2026-12-24",
+      "target_end_exclusive": "2027-01-21"
     }
   },
   "road_version": "od60-v1"
