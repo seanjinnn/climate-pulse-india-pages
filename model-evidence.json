@@ -1,7 +1,7 @@
 {
   "current": {
-    "release_id": "IND-2026-12-25",
-    "issue_utc": "2026-12-25T00:00:00Z",
+    "release_id": "IND-2026-12-26",
+    "issue_utc": "2026-12-26T00:00:00Z",
     "model_version": "gefs-worldpop-india-impact-pdfm-v3",
     "district_model": "The frozen district queue uses GEFS_SEVERITY (4,410 records).",
     "spatial_model": "Maps show ensemble-mean exposure from the 31-member GEFS hazard footprints over WorldPop 2025 constrained R2025A.",
@@ -14,19 +14,19 @@
       "VECTOR_NOT_ISSUE_QUALIFIED": 4030,
       "FORECAST_UNAVAILABLE": 380
     },
-    "generated_at_utc": "2026-12-26T15:40:49.702896+00:00",
-    "sealed_sha256": "b03005f6882e69a4a0aa91c4ad14de867d4e58471826514de1ba151f5417dc77",
+    "generated_at_utc": "2026-12-28T04:12:49.652618+00:00",
+    "sealed_sha256": "76b86a73c057cf4ce7927186a71982597d09742966731ec48ad4b9406108577e",
     "windows": [
       {
         "horizon_days": 14,
-        "start": "2026-12-25",
-        "end_exclusive": "2027-01-08",
+        "start": "2026-12-26",
+        "end_exclusive": "2027-01-09",
         "definition": "CONTINUOUS_FROM_INIT"
       },
       {
         "horizon_days": 28,
-        "start": "2026-12-25",
-        "end_exclusive": "2027-01-22",
+        "start": "2026-12-26",
+        "end_exclusive": "2027-01-23",
         "definition": "CONTINUOUS_FROM_INIT"
       }
     ]
@@ -213,14 +213,14 @@
     "interaction_implementation": "../Climate Pulse PDFM Interaction/pdfm_interaction.py",
     "temporal_split": "../Climate Pulse PDFM Exposure/split.json",
     "current_feed": "apps/climate-pulse-national-monitoring/public/latest-forecasts.json",
-    "current_manifest": "outputs/operational/IND-2026-12-25/manifest.json",
-    "current_records": "outputs/operational/IND-2026-12-25/national_admin2.csv",
+    "current_manifest": "outputs/operational/IND-2026-12-26/manifest.json",
+    "current_records": "outputs/operational/IND-2026-12-26/national_admin2.csv",
     "current_map_export": "scripts/refresh_operational_feed.py:display"
   },
   "evidence_sha256": {
     "archived_interaction_metrics.csv": "cbacc1b4cca5a94d249d537da56cf49d12ac9954678a3d093f6d88f30238f0d4",
     "registered_test.csv": "7ec029985d7d25fd47edda3704816060eb9936758300018db309486fe3e661a0",
-    "national_admin2.csv": "b03005f6882e69a4a0aa91c4ad14de867d4e58471826514de1ba151f5417dc77"
+    "national_admin2.csv": "76b86a73c057cf4ce7927186a71982597d09742966731ec48ad4b9406108577e"
   },
   "pdfm_research": {
     "pdfm_model_version": "v2.1",
