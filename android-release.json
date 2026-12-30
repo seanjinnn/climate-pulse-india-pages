@@ -1,34 +1,34 @@
 {
-  "version": "6.7.4",
+  "version": "6.7.5",
   "package": "org.climatepulse.india.connected",
-  "file": "climate-pulse-field-review-6.7.4.apk",
-  "bytes": 443462,
-  "sha256": "f040e06520db15492eafdefe22fe9303223c2314576c9fe7a2b6c43ee9ba6088",
-  "signature": "Climate Pulse Field Review signing certificate. Earlier builds used a different certificate and cannot be upgraded in place.",
+  "file": "climate-pulse-field-review-6.7.5.apk",
+  "bytes": 541766,
+  "sha256": "3eb3fd1917558423a2589bfac10fa877e0911898a4663025f1417a3bf0314a1d",
+  "signature": "Same signing certificate as 6.7.4. Earlier signing lineages require a separate installation.",
   "public_oauth_configured": true,
   "acceptance_scope": "PUBLIC_BROWSING_ARCGIS_REQUIRED_FOR_SUBMISSION_REVIEW",
   "app_cloud_submission": "NOT_RUN_NO_CLOUD_WRITES",
   "demo_mode": false,
-  "version_code": 23,
+  "version_code": 24,
   "signing_certificate_sha256": "e11f5342a5606e5c38647b8895afe8f8b9ffbee524795b8d2ff12aa49d1ab1a6",
-  "forecast_issue": "2026-12-18 00:00 UTC",
+  "forecast_issue": "2026-12-28 00:00 UTC",
   "windows": {
     "14": {
-      "release": "IND-2026-12-18",
-      "issue": "2026-12-18 00:00 UTC",
-      "start": "2026-12-18",
-      "end": "2027-01-01",
-      "sealedSha256": "199a6f10bfab9acd1c5ac1199c42b573098dc630b6b6c8f4e102dd041a107017",
+      "release": "IND-2026-12-28",
+      "issue": "2026-12-28 00:00 UTC",
+      "start": "2026-12-28",
+      "end": "2027-01-11",
+      "sealedSha256": "661309c5f772df6be7a8832175a4854c30ab15b6ff7a0a35eba52d87946fe7c5",
       "windowDefinition": "CONTINUOUS_FROM_INIT"
     },
     "28": {
-      "release": "IND-2026-12-18",
-      "issue": "2026-12-18 00:00 UTC",
-      "start": "2026-12-18",
-      "end": "2027-01-15",
-      "sealedSha256": "199a6f10bfab9acd1c5ac1199c42b573098dc630b6b6c8f4e102dd041a107017",
+      "release": "IND-2026-12-28",
+      "issue": "2026-12-28 00:00 UTC",
+      "start": "2026-12-28",
+      "end": "2027-01-25",
+      "sealedSha256": "661309c5f772df6be7a8832175a4854c30ab15b6ff7a0a35eba52d87946fe7c5",
       "windowDefinition": "CONTINUOUS_FROM_INIT"
     }
   },
-  "source_publication_sha256": "6926f991a2fb72e015fc5f2ac1e917853e3b4632c38a942a9bb18ba29e45f7f1"
+  "source_publication_sha256": "c48a4062d01689f16dc870ba3204493ef62efc65328ad514dbbf978b24139115"
 }
