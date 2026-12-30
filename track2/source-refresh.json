@@ -1,8 +1,9 @@
 {
-  "checked_at": "2026-12-19T01:25:06.356205+00:00",
+  "checked_at": "2026-12-30T01:25:05.323299+00:00",
   "counts": {
-    "not_modified": 3,
-    "verified": 45
+    "check_failed": 1,
+    "table_verified_html_changed": 1,
+    "verified": 46
   },
   "mode": "online",
   "reference_years": {
@@ -32,7 +33,7 @@
       "expected_sha256": "161d494db22e424cb872b04132f7f5d8f0b9816d8436513b7b21436f001e0e62",
       "family": "pinned_publication",
       "id": "DHS_2024",
-      "status": "not_modified",
+      "status": "verified",
       "url": "https://www.health.gov.ng/wp-content/uploads/2025/10/NDHS-2024-Final-Report_Disseminated17102025.pdf"
     },
     {
@@ -55,7 +56,7 @@
       "expected_sha256": "1b9329c8f3ee6e7f29ab6c0aaa92c2a6b2f6b0a8b24537c7c35d3899370b6322",
       "family": "pinned_publication",
       "id": "SARC_directory",
-      "status": "verified",
+      "status": "check_failed",
       "url": "https://herstoryourstory.ng/download/2580/?tmstv=1795599864"
     },
     {
@@ -95,7 +96,7 @@
       "expected_sha256": "6cc62f9a60eb5cca74296abcbd571b88d3f9f343e4b7f1429433de1dba0c754d",
       "family": "pinned_publication",
       "id": "UNICEF_child_marriage",
-      "status": "not_modified",
+      "status": "table_verified_html_changed",
       "url": "https://childmarriagedata.org/country-profiles/nigeria/"
     },
     {
@@ -391,7 +392,7 @@
       "expected_sha256": "d99a25b21e762cb08ae77ec402dbdfe9398538492a265ecd0ab32155b1caff0b",
       "family": "pinned_publication",
       "id": "women_justice_centres",
-      "status": "not_modified",
+      "status": "verified",
       "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/cjm/cjm2025_RR.pdf"
     }
   ],
